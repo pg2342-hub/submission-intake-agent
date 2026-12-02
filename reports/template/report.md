@@ -13,7 +13,7 @@ Agent `agent:template_reader`, 30 cases, 3 run(s).
 | 2 | 22 of 30 | 7 |
 | 3 | 22 of 30 | 7 |
 
-Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 4.8 ms per case.
+Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 3.8 ms per case.
 
 ## Cases
 
@@ -30,7 +30,7 @@ Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 4.8 ms per case.
 | Pest control in Florida | small_commercial | 3 of 3 runs |  |
 | Mover, outside admitted appetite | small_commercial | 3 of 3 runs |  |
 | Florist, revenue written as $640K | small_commercial | 3 of 3 runs |  |
-| Gym, only last year's application attached | small_commercial | 0 of 3 runs | asks_producer, fields, markets, no_wrong_value_sent |
+| Gym, only last year's application attached | small_commercial | 0 of 3 runs | asks_producer, evidence, fields, markets, no_wrong_value_sent |
 | Machine shop, three lines, clean | middle_market | 3 of 3 runs |  |
 | Cold storage in California | middle_market | 3 of 3 runs |  |
 | Box plant, year built does not match | middle_market | 0 of 3 runs | asks_producer, fields, markets, no_wrong_value_sent |

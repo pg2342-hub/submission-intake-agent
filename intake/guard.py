@@ -55,6 +55,16 @@ def _date_ok(value: str, quotes: list[str]) -> bool:
     return any(p in norm(q) for q in quotes for p in pats)
 
 
+def _dates(quote: str) -> list[date]:
+    out = []
+    for m, d, y in re.findall(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", quote):
+        try:
+            out.append(date(int(y), int(m), int(d)))
+        except ValueError:
+            pass
+    return out
+
+
 def check_field(name: str, prop: dict, sub: Submission) -> tuple[object, str]:
     """Return (value that stands, problem or '')."""
     status, value, ev = prop.get("status"), prop.get("value"), prop.get("evidence") or []
@@ -79,9 +89,16 @@ def check_field(name: str, prop: dict, sub: Submission) -> tuple[object, str]:
     elif name in BOOLEAN:
         if not isinstance(value, bool):
             return UNVERIFIED, f"{name}: not yes or no ({value})"
+        if name == "current_application" and value and sub.received:
+            # a new-business application proposes a term that has not started; one that cites an earlier effective date is for a past term
+            past = [d for q in quotes if "effective" in q.lower() for d in _dates(q) if d < sub.received]
+            if past:
+                return UNVERIFIED, f"current_application: the cited application is for a term that started {past[0].isoformat()}, before the submission arrived"
     elif name == "effective_date":
         if not _date_ok(value, quotes):
             return UNVERIFIED, f"effective_date: {value} does not match the quoted text"
+        if sub.received and date.fromisoformat(value) < sub.received:
+            return UNVERIFIED, f"effective_date: {value} is before the submission arrived"
     elif name == "construction":
         if value not in CONSTRUCTION:
             return UNVERIFIED, f"construction: {value} is not a listed class"

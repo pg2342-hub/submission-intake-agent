@@ -50,7 +50,7 @@ Report every one of these fields: {", ".join(FIELDS)}.
 - status "conflict": the sources give different values and nothing in them says which is right. Value null, and quote each version.
   If a later message or the producer explicitly corrects a value, use the corrected value; that is not a conflict.
 - Units: revenue, payroll and values in whole US dollars; employees as full-time count; payroll is the total across states.
-- effective_date: ISO date. construction: one of {", ".join(CONSTRUCTION)}. state: two-letter code of the insured's mailing address. street: the street line of the mailing address. postal_code: five-digit ZIP.
+- effective_date: ISO date of the requested new term, after the email's Date. A month and day with no year means the next one after the email's Date. construction: one of {", ".join(CONSTRUCTION)}. state: two-letter code of the insured's mailing address. street: the street line of the mailing address. postal_code: five-digit ZIP.
 - loss_runs: true if three years of loss runs are attached, false if not attached. current_application: false if the only
   application attached is for a past policy term, otherwise true. mfa: whether MFA is on both email and remote access.
 - dba: the 'doing business as' name, or status missing with null if there is none.

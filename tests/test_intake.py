@@ -5,8 +5,8 @@ import pytest
 
 from agent import template_reader
 from intake.drafts import market_drafts, producer_note
-from intake.guard import finalize, numbers
-from intake.playbook import Playbook
+from intake.guard import check_field, finalize, numbers
+from intake.playbook import UNVERIFIED, Playbook
 from intake.sources import Submission
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,3 +76,20 @@ def test_drafts_and_note():
     out = template_reader({"id": "SC-06"})
     assert any(d["market"] == "Harbor Mutual" for d in market_drafts(out))
     assert "loss runs" in producer_note(out)
+
+
+def test_past_term_application_is_held():
+    sub = Submission.load("SC-12")
+    prop = {"status": "found", "value": True,
+            "evidence": [{"source": "Redline_2026_Application.pdf", "quote": "Proposed effective date: 01/01/2026"}]}
+    value, why = check_field("current_application", prop, sub)
+    assert value == UNVERIFIED and "before the submission arrived" in why
+
+
+def test_effective_date_before_arrival_is_held():
+    sub = Submission.load("SC-12")
+    prop = {"status": "found", "value": "2026-01-01",
+            "evidence": [{"source": "Redline_2026_Application.pdf", "quote": "Proposed effective date: 01/01/2026"}]}
+    assert check_field("effective_date", prop, sub)[0] == UNVERIFIED
+    ok = {"status": "found", "value": "2027-01-01", "evidence": [{"source": "email", "quote": "effective 1/1"}]}
+    assert check_field("effective_date", ok, sub) == ("2027-01-01", "")

@@ -255,12 +255,13 @@ def main() -> None:
     pb = Playbook()
     OUT.mkdir(parents=True, exist_ok=True)
     rows = []
-    for case in CASES:
+    for i, case in enumerate(CASES):
         d = OUT / case["id"]
         d.mkdir(exist_ok=True)
         name, addr = PRODUCERS[case["team"]]
         first = case["truth"]["insured_name"]
-        header = f"From: {name} <{addr}>\nTo: placement@westline.example\nSubject: New business: {first}\n\n"
+        sent = f"{['Thu', 'Fri', 'Mon', 'Tue', 'Wed'][i % 5]}, {[19, 20, 23, 24, 25][i % 5]} Nov 2026 {9 + i % 7:02d}:{(i * 7) % 60:02d}:00 -0700"
+        header = f"From: {name} <{addr}>\nTo: placement@westline.example\nDate: {sent}\nSubject: New business: {first}\n\n"
         (d / "email.txt").write_text(header + case["email"] + "\n", encoding="utf-8")
         for fname, forms in case["files"].items():
             write_pdf(d / fname, forms)

@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from datetime import date
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 from pypdf import PdfReader
@@ -24,6 +26,15 @@ class Submission:
     email: str
     attachments: dict[str, Path] = field(default_factory=dict)
     text: dict[str, str] = field(default_factory=dict)  # source name -> text ("email" or a file name)
+
+    @property
+    def received(self) -> date | None:
+        """The day the producer's email arrived, from its Date header."""
+        m = re.search(r"^Date: (.+)$", self.email, re.M)
+        try:
+            return parsedate_to_datetime(m.group(1)).date() if m else None
+        except (TypeError, ValueError):
+            return None
 
     @classmethod
     def load(cls, case_id: str, root: Path = CASES) -> "Submission":
