@@ -20,7 +20,7 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:template_reader</code>, 30 cases, 1 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 3.9 ms per case.</p>
+<p class="muted">Agent <code>agent:template_reader</code>, 30 cases, 1 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 3.8 ms per case.</p>
 <ul><li>run 1: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07</li><li>run 1: all submissions passed 22 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>22 of 30</td><td>7</td></tr></table></div>
@@ -145,7 +145,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Dental office, revenue does not match</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Dental office, revenue does not match</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 420000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -186,7 +186,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hardware store, WC payroll left blank</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hardware store, WC payroll left blank</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -230,7 +230,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;payroll&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Auto repair, loss runs still to come</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Auto repair, loss runs still to come</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -357,7 +357,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pest control in Florida</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pest control in Florida</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -640,7 +640,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Assisted living, GL needs wholesale</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Assisted living, GL needs wholesale</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2400000,
   &quot;building_value&quot;: 22000000,
@@ -680,7 +680,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Warehouse, two-state payroll, no loss runs</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Warehouse, two-state payroll, no loss runs</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -935,7 +935,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dental office without MFA</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dental office without MFA</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1127,7 +1127,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Home health agency, cyber</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Home health agency, cyber</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1165,7 +1165,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company over E&amp;O appetite</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company over E&amp;O appetite</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1206,7 +1206,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CPA firm, another client in the thread</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CPA firm, another client in the thread</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,

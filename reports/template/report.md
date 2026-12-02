@@ -11,7 +11,7 @@ Agent `agent:template_reader`, 30 cases, 1 run(s).
 |---|---|---|
 | 1 | 22 of 30 | 7 |
 
-Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 3.9 ms per case.
+Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 3.8 ms per case.
 
 ## Cases
 

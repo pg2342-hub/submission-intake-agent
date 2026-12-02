@@ -37,7 +37,7 @@ def _boxes(text: str) -> dict[str, str]:
         if ":" not in ln:
             continue
         label, _, rest = ln.partition(":")
-        if not rest.strip() and i + 1 < len(lines) and not lines[i + 1].endswith(":"):
+        if not rest.strip() and i + 1 < len(lines) and ":" not in lines[i + 1]:
             rest = lines[i + 1]
         out.setdefault(label.strip(), rest.strip())
     return out
