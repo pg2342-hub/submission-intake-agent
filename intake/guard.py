@@ -18,7 +18,7 @@ from .sources import Submission, norm
 ROOT = Path(__file__).resolve().parent.parent
 NUMERIC = {"revenue", "employees", "payroll", "year_started", "bpp_value", "building_value", "year_built", "records_count"}
 BOOLEAN = {"mfa", "sprinklered", "loss_runs", "current_application"}
-TEXT = {"insured_name", "dba", "city", "state", "construction", "effective_date"}
+TEXT = {"insured_name", "dba", "street", "city", "state", "postal_code", "construction", "effective_date"}
 FIELDS = sorted(NUMERIC | BOOLEAN | TEXT)
 CONSTRUCTION = ["frame", "joisted_masonry", "noncombustible", "masonry_noncombustible", "fire_resistive"]
 LINES = ["gl", "bop", "wc", "property", "cyber", "eo"]

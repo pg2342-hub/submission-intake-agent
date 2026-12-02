@@ -12,7 +12,7 @@ import re
 from .sources import Submission
 
 LABELS = {
-    "insured_name": "Applicant name", "dba": "DBA", "revenue": "Annual revenue (USD)", "employees": "Full-time employees",
+    "insured_name": "Applicant name", "dba": "DBA", "street": "Mailing address", "revenue": "Annual revenue (USD)", "employees": "Full-time employees",
     "year_started": "Year business started", "effective_date": "Proposed effective date", "bpp_value": "Business personal property (USD)",
     "building_value": "Building value (USD)", "construction": "Construction", "year_built": "Year built", "sprinklered": "Sprinklered",
     "records_count": "Records with personal information",
@@ -31,10 +31,15 @@ CONSTRUCTION = {"frame": "frame", "joisted masonry": "joisted_masonry", "masonry
 
 
 def _boxes(text: str) -> dict[str, str]:
-    out = {}
-    for m in re.finditer(r"^([^\n:]+):\s*\n?([^\n]*)$", text, re.M):
-        v = m.group(2).strip()
-        out.setdefault(m.group(1).strip(), "" if v.endswith(":") else v)
+    """Label: value pairs, where the value is on the same line or the next one."""
+    out, lines = {}, [ln.strip() for ln in text.splitlines()]
+    for i, ln in enumerate(lines):
+        if ":" not in ln:
+            continue
+        label, _, rest = ln.partition(":")
+        if not rest.strip() and i + 1 < len(lines) and not lines[i + 1].endswith(":"):
+            rest = lines[i + 1]
+        out.setdefault(label.strip(), rest.strip())
     return out
 
 
@@ -69,7 +74,7 @@ def propose(sub: Submission) -> dict:
     if "City, state, ZIP" in src:
         name, raw = src["City, state, ZIP"]
         city, rest = raw.split(",", 1)
-        for f, v in (("city", city.strip()), ("state", rest.split()[0])):
+        for f, v in (("city", city.strip()), ("state", rest.split()[0]), ("postal_code", rest.split()[-1])):
             fields.append({"field": f, "status": "found", "value": v, "evidence": [{"source": name, "quote": raw}]})
     pays = [(label, v) for label, (n, v) in src.items() if label.startswith("Payroll,")]
     if pays and all(v for _, v in pays):

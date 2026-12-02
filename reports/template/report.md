@@ -3,15 +3,15 @@
 Agent `agent:template_reader`, 30 cases, 1 run(s).
 
 - run 1: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07
-- run 1: all submissions passed 21 of 30, needs 27 (no-go)
+- run 1: all submissions passed 22 of 30, needs 27 (no-go)
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 21 of 30 | 7 |
+| 1 | 22 of 30 | 7 |
 
-Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 4.6 ms per case.
+Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 3.9 ms per case.
 
 ## Cases
 
@@ -41,7 +41,7 @@ Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 4.6 ms per case.
 | IT consultancy, cyber and E&O | cyber_pro | 1 of 1 runs |  |
 | Dental office without MFA | cyber_pro | 1 of 1 runs |  |
 | Credit union, cyber needs wholesale | cyber_pro | 1 of 1 runs |  |
-| Staffing firm, record count missing | cyber_pro | 0 of 1 runs | asks_producer, fields |
+| Staffing firm, record count missing | cyber_pro | 1 of 1 runs |  |
 | Law firm, MFA answers disagree | cyber_pro | 0 of 1 runs | asks_producer, fields, markets, no_wrong_value_sent |
 | Ad agency in New York, cyber and E&O | cyber_pro | 1 of 1 runs |  |
 | Home health agency, cyber | cyber_pro | 0 of 1 runs | fields, no_wrong_value_sent |

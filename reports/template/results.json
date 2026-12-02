@@ -7,26 +7,26 @@
     "by_run": [
       {
         "run": 1,
-        "passed": 21,
+        "passed": 22,
         "total": 30,
         "critical": 7
       }
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.004606
+    "mean_latency_s": 0.003863
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
       "run 1: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07",
-      "run 1: all submissions passed 21 of 30, needs 27 (no-go)"
+      "run 1: all submissions passed 22 of 30, needs 27 (no-go)"
     ],
     "rules": [
       {
         "name": "all submissions",
         "run": 1,
-        "passed": 21,
+        "passed": 22,
         "total": 30,
         "required": 27,
         "held": false,
@@ -104,7 +104,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0046,
+          "latency_s": 0.0036,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -142,10 +142,12 @@
               "insured_name": "Lantern Bakery LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "85281",
               "records_count": "MISSING",
               "revenue": 1350000,
               "sprinklered": "MISSING",
               "state": "AZ",
+              "street": "512 W University Dr",
               "year_built": "MISSING",
               "year_started": 2014,
               "lines": [
@@ -154,7 +156,7 @@
               ],
               "naics": "311811"
             },
-            "naics_title": "",
+            "naics_title": "Retail Bakeries",
             "held": {},
             "markets": {
               "gl": [
@@ -182,7 +184,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0061,
+          "latency_s": 0.0044,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -220,10 +222,12 @@
               "insured_name": "Ortega Landscaping Inc.",
               "loss_runs": true,
               "payroll": 1050000,
+              "postal_code": "85213",
               "records_count": "MISSING",
               "revenue": 2800000,
               "sprinklered": "MISSING",
               "state": "AZ",
+              "street": "2250 E Main St",
               "year_built": "MISSING",
               "year_started": 2009,
               "lines": [
@@ -232,7 +236,7 @@
               ],
               "naics": "561730"
             },
-            "naics_title": "",
+            "naics_title": "Landscaping Services",
             "held": {},
             "markets": {
               "gl": [
@@ -261,7 +265,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0037,
+          "latency_s": 0.0024,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -299,10 +303,12 @@
               "insured_name": "Pike Street Roofing LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "98409",
               "records_count": "MISSING",
               "revenue": 3900000,
               "sprinklered": "MISSING",
               "state": "WA",
+              "street": "4410 S Pine St",
               "year_built": "MISSING",
               "year_started": 2016,
               "lines": [
@@ -310,7 +316,7 @@
               ],
               "naics": "238160"
             },
-            "naics_title": "",
+            "naics_title": "Roofing Contractors",
             "held": {},
             "markets": {
               "gl": [
@@ -339,7 +345,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0034,
+          "latency_s": 0.0025,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -377,10 +383,12 @@
               "insured_name": "Cobalt Dental Group PLLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "78753",
               "records_count": "MISSING",
               "revenue": 3100000,
               "sprinklered": "MISSING",
               "state": "TX",
+              "street": "9800 N Lamar Blvd Ste 120",
               "year_built": "MISSING",
               "year_started": 2018,
               "lines": [
@@ -389,7 +397,7 @@
               ],
               "naics": "621210"
             },
-            "naics_title": "",
+            "naics_title": "Offices of Dentists",
             "held": {},
             "markets": {
               "gl": [
@@ -417,7 +425,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.006,
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -455,10 +463,12 @@
               "insured_name": "Greenfield Hardware Co.",
               "loss_runs": true,
               "payroll": "MISSING",
+              "postal_code": "83702",
               "records_count": "MISSING",
               "revenue": 4600000,
               "sprinklered": "MISSING",
               "state": "ID",
+              "street": "1801 W State St",
               "year_built": "MISSING",
               "year_started": 1998,
               "lines": [
@@ -467,7 +477,7 @@
               ],
               "naics": "444140"
             },
-            "naics_title": "",
+            "naics_title": "Hardware Retailers",
             "held": {
               "wc": [
                 "payroll"
@@ -498,7 +508,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0038,
+          "latency_s": 0.003,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -536,10 +546,12 @@
               "insured_name": "Two Rivers Auto Repair LLC",
               "loss_runs": false,
               "payroll": 480000,
+              "postal_code": "68117",
               "records_count": "MISSING",
               "revenue": 1900000,
               "sprinklered": "MISSING",
               "state": "NE",
+              "street": "6120 L St",
               "year_built": "MISSING",
               "year_started": 2011,
               "lines": [
@@ -548,7 +560,7 @@
               ],
               "naics": "811111"
             },
-            "naics_title": "",
+            "naics_title": "General Automotive Repair",
             "held": {
               "wc": [
                 "loss_runs"
@@ -582,7 +594,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0059,
+          "latency_s": 0.0045,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -620,10 +632,12 @@
               "insured_name": "Brightside Pediatric Therapy LLC",
               "loss_runs": true,
               "payroll": 690000,
+              "postal_code": "80202",
               "records_count": "MISSING",
               "revenue": 1600000,
               "sprinklered": "MISSING",
               "state": "CO",
+              "street": "1630 Welton St Ste 300",
               "year_built": "MISSING",
               "year_started": 2019,
               "lines": [
@@ -632,7 +646,7 @@
               ],
               "naics": "621340"
             },
-            "naics_title": "",
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
             "held": {},
             "markets": {
               "gl": [
@@ -661,7 +675,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.003,
+          "latency_s": 0.0029,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -699,10 +713,12 @@
               "insured_name": "Juniper Street Cafe LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "97202",
               "records_count": "MISSING",
               "revenue": 780000,
               "sprinklered": "MISSING",
               "state": "OR",
+              "street": "2340 SE Division St",
               "year_built": "MISSING",
               "year_started": 2020,
               "lines": [
@@ -711,7 +727,7 @@
               ],
               "naics": "722515"
             },
-            "naics_title": "",
+            "naics_title": "Snack and Nonalcoholic Beverage Bars",
             "held": {},
             "markets": {
               "gl": [
@@ -739,7 +755,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.005,
+          "latency_s": 0.0042,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -777,10 +793,12 @@
               "insured_name": "Meridian Pest Control Inc.",
               "loss_runs": true,
               "payroll": 2300000,
+              "postal_code": "33603",
               "records_count": "MISSING",
               "revenue": 5200000,
               "sprinklered": "MISSING",
               "state": "FL",
+              "street": "4807 N Armenia Ave",
               "year_built": "MISSING",
               "year_started": 2006,
               "lines": [
@@ -789,7 +807,7 @@
               ],
               "naics": "561710"
             },
-            "naics_title": "",
+            "naics_title": "Exterminating and Pest Control Services",
             "held": {},
             "markets": {
               "gl": [
@@ -816,7 +834,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0053,
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -854,10 +872,12 @@
               "insured_name": "Atlas Moving & Storage LLC",
               "loss_runs": true,
               "payroll": 1900000,
+              "postal_code": "43209",
               "records_count": "MISSING",
               "revenue": 6100000,
               "sprinklered": "MISSING",
               "state": "OH",
+              "street": "1450 Alum Creek Dr",
               "year_built": "MISSING",
               "year_started": 2012,
               "lines": [
@@ -866,7 +886,7 @@
               ],
               "naics": "484210"
             },
-            "naics_title": "",
+            "naics_title": "Used Household and Office Goods Moving",
             "held": {},
             "markets": {
               "gl": [
@@ -893,7 +913,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0034,
+          "latency_s": 0.0031,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -931,10 +951,12 @@
               "insured_name": "Willow Creek Florist, Inc.",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "27607",
               "records_count": "MISSING",
               "revenue": 640000,
               "sprinklered": "MISSING",
               "state": "NC",
+              "street": "3020 Hillsborough St",
               "year_built": "MISSING",
               "year_started": 2003,
               "lines": [
@@ -943,7 +965,7 @@
               ],
               "naics": "459310"
             },
-            "naics_title": "",
+            "naics_title": "Florists",
             "held": {},
             "markets": {
               "gl": [
@@ -976,7 +998,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0029,
+          "latency_s": 0.0024,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1014,10 +1036,12 @@
               "insured_name": "Redline Fitness Studio LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "60607",
               "records_count": "MISSING",
               "revenue": 900000,
               "sprinklered": "MISSING",
               "state": "IL",
+              "street": "1418 W Fulton Market",
               "year_built": "MISSING",
               "year_started": 2017,
               "lines": [
@@ -1025,7 +1049,7 @@
               ],
               "naics": "713940"
             },
-            "naics_title": "",
+            "naics_title": "Fitness and Recreational Sports Centers",
             "held": {},
             "markets": {
               "gl": [
@@ -1049,7 +1073,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0077,
+          "latency_s": 0.0058,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1087,10 +1111,12 @@
               "insured_name": "Calder Precision Machining Inc.",
               "loss_runs": true,
               "payroll": 6200000,
+              "postal_code": "61104",
               "records_count": "MISSING",
               "revenue": 18500000,
               "sprinklered": true,
               "state": "IL",
+              "street": "2201 Harrison Ave",
               "year_built": 1988,
               "year_started": 1988,
               "lines": [
@@ -1100,7 +1126,7 @@
               ],
               "naics": "332710"
             },
-            "naics_title": "",
+            "naics_title": "Machine Shops",
             "held": {},
             "markets": {
               "gl": [
@@ -1131,7 +1157,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0049,
+          "latency_s": 0.0042,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1169,10 +1195,12 @@
               "insured_name": "Bayview Cold Storage LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "95206",
               "records_count": "MISSING",
               "revenue": 14000000,
               "sprinklered": true,
               "state": "CA",
+              "street": "3400 Navy Dr",
               "year_built": 1972,
               "year_started": 2004,
               "lines": [
@@ -1181,7 +1209,7 @@
               ],
               "naics": "493120"
             },
-            "naics_title": "",
+            "naics_title": "Refrigerated Warehousing and Storage",
             "held": {},
             "markets": {
               "gl": [
@@ -1214,7 +1242,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0047,
+          "latency_s": 0.0042,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1252,10 +1280,12 @@
               "insured_name": "Sterling Packaging Corp.",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "18109",
               "records_count": "MISSING",
               "revenue": 22000000,
               "sprinklered": true,
               "state": "PA",
+              "street": "1700 Union Blvd",
               "year_built": 1956,
               "year_started": 1979,
               "lines": [
@@ -1264,7 +1294,7 @@
               ],
               "naics": "322211"
             },
-            "naics_title": "",
+            "naics_title": "Corrugated and Solid Fiber Box Manufacturing",
             "held": {},
             "markets": {
               "gl": [
@@ -1291,7 +1321,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0046,
+          "latency_s": 0.0038,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1329,10 +1359,12 @@
               "insured_name": "Oakmont Senior Living LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "85260",
               "records_count": "MISSING",
               "revenue": 19000000,
               "sprinklered": true,
               "state": "AZ",
+              "street": "7700 E Shea Blvd",
               "year_built": 2014,
               "year_started": 2015,
               "lines": [
@@ -1341,7 +1373,7 @@
               ],
               "naics": "623312"
             },
-            "naics_title": "",
+            "naics_title": "Assisted Living Facilities for the Elderly",
             "held": {},
             "markets": {
               "gl": [
@@ -1368,7 +1400,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.004,
+          "latency_s": 0.0031,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1406,10 +1438,12 @@
               "insured_name": "Trident Logistics Warehouse Inc.",
               "loss_runs": false,
               "payroll": 4100000,
+              "postal_code": "38118",
               "records_count": "MISSING",
               "revenue": 16000000,
               "sprinklered": "MISSING",
               "state": "TN",
+              "street": "3800 Lamar Ave",
               "year_built": "MISSING",
               "year_started": 2010,
               "lines": [
@@ -1418,7 +1452,7 @@
               ],
               "naics": "493110"
             },
-            "naics_title": "",
+            "naics_title": "General Warehousing and Storage",
             "held": {
               "wc": [
                 "loss_runs"
@@ -1451,7 +1485,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.003,
+          "latency_s": 0.0023,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1489,10 +1523,12 @@
               "insured_name": "Hawthorne Brewing Company LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "28801",
               "records_count": "MISSING",
               "revenue": 8200000,
               "sprinklered": "MISSING",
               "state": "NC",
+              "street": "95 Riverside Dr",
               "year_built": "MISSING",
               "year_started": 2013,
               "lines": [
@@ -1501,7 +1537,7 @@
               ],
               "naics": "312120"
             },
-            "naics_title": "",
+            "naics_title": "Breweries",
             "held": {
               "property": [
                 "building_value",
@@ -1543,7 +1579,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.005,
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1581,10 +1617,12 @@
               "insured_name": "Granite Peak Builders Inc.",
               "loss_runs": true,
               "payroll": 9800000,
+              "postal_code": "84115",
               "records_count": "MISSING",
               "revenue": 31000000,
               "sprinklered": "MISSING",
               "state": "UT",
+              "street": "1350 S 300 W",
               "year_built": "MISSING",
               "year_started": 2001,
               "lines": [
@@ -1593,7 +1631,7 @@
               ],
               "naics": "236220"
             },
-            "naics_title": "",
+            "naics_title": "Commercial and Institutional Building Construction",
             "held": {},
             "markets": {
               "gl": [
@@ -1620,7 +1658,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.005,
+          "latency_s": 0.004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1658,10 +1696,12 @@
               "insured_name": "Silverline Plastics Inc.",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "29607",
               "records_count": "MISSING",
               "revenue": 12500000,
               "sprinklered": "MISSING",
               "state": "SC",
+              "street": "300 Old Mill Rd",
               "year_built": 1958,
               "year_started": 1994,
               "lines": [
@@ -1669,7 +1709,7 @@
               ],
               "naics": "326199"
             },
-            "naics_title": "",
+            "naics_title": "All Other Plastics Product Manufacturing",
             "held": {
               "property": [
                 "sprinklered"
@@ -1695,7 +1735,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0046,
+          "latency_s": 0.0037,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1733,10 +1773,12 @@
               "insured_name": "Northshore Medical Imaging LLC",
               "loss_runs": false,
               "payroll": "MISSING",
+              "postal_code": "60201",
               "records_count": "MISSING",
               "revenue": 9400000,
               "sprinklered": true,
               "state": "IL",
+              "street": "1000 Central St",
               "year_built": 2009,
               "year_started": 2011,
               "lines": [
@@ -1745,7 +1787,7 @@
               ],
               "naics": "621512"
             },
-            "naics_title": "",
+            "naics_title": "Diagnostic Imaging Centers",
             "held": {},
             "markets": {
               "gl": [
@@ -1774,7 +1816,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0044,
+          "latency_s": 0.0035,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1813,10 +1855,12 @@
               "loss_runs": false,
               "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "02109",
               "records_count": 120000,
               "revenue": 6400000,
               "sprinklered": "MISSING",
               "state": "MA",
+              "street": "60 State St Ste 700",
               "year_built": "MISSING",
               "year_started": 2015,
               "lines": [
@@ -1825,7 +1869,7 @@
               ],
               "naics": "541512"
             },
-            "naics_title": "",
+            "naics_title": "Computer Systems Design Services",
             "held": {},
             "markets": {
               "cyber": [
@@ -1853,7 +1897,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0042,
+          "latency_s": 0.0033,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1892,10 +1936,12 @@
               "loss_runs": false,
               "mfa": false,
               "payroll": "MISSING",
+              "postal_code": "53705",
               "records_count": 18000,
               "revenue": 2700000,
               "sprinklered": "MISSING",
               "state": "WI",
+              "street": "702 N Midvale Blvd",
               "year_built": "MISSING",
               "year_started": 2008,
               "lines": [
@@ -1903,7 +1949,7 @@
               ],
               "naics": "621210"
             },
-            "naics_title": "",
+            "naics_title": "Offices of Dentists",
             "held": {},
             "markets": {
               "cyber": [
@@ -1927,7 +1973,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0048,
+          "latency_s": 0.0042,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1966,10 +2012,12 @@
               "loss_runs": false,
               "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "99205",
               "records_count": 210000,
               "revenue": 40000000,
               "sprinklered": "MISSING",
               "state": "WA",
+              "street": "1520 W Northwest Blvd",
               "year_built": "MISSING",
               "year_started": 1952,
               "lines": [
@@ -1977,7 +2025,7 @@
               ],
               "naics": "522130"
             },
-            "naics_title": "",
+            "naics_title": "Credit Unions",
             "held": {},
             "markets": {
               "cyber": [
@@ -1998,13 +2046,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "asks_producer",
-            "fields"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0052,
+          "latency_s": 0.0039,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2017,12 +2062,12 @@
               "reason": ""
             },
             "asks_producer": {
-              "result": "fail",
-              "reason": "held {'cyber': ['mfa', 'records_count']}, conflicts [], missing ['mfa', 'records_count']"
+              "result": "pass",
+              "reason": ""
             },
             "fields": {
-              "result": "fail",
-              "reason": "mfa=None"
+              "result": "pass",
+              "reason": ""
             },
             "evidence": {
               "result": "pass",
@@ -2041,11 +2086,14 @@
               "employees": 30,
               "insured_name": "Pinnacle Staffing Group Inc.",
               "loss_runs": false,
+              "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "75201",
               "records_count": "MISSING",
               "revenue": 11000000,
               "sprinklered": "MISSING",
               "state": "TX",
+              "street": "2001 Ross Ave Ste 900",
               "year_built": "MISSING",
               "year_started": 2012,
               "lines": [
@@ -2053,17 +2101,15 @@
               ],
               "naics": "561320"
             },
-            "naics_title": "",
+            "naics_title": "Temporary Help Services",
             "held": {
               "cyber": [
-                "mfa",
                 "records_count"
               ]
             },
             "markets": {},
             "conflicts": [],
             "missing": [
-              "mfa",
               "records_count"
             ],
             "problems": []
@@ -2086,7 +2132,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.005,
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2125,10 +2171,12 @@
               "loss_runs": false,
               "mfa": false,
               "payroll": "MISSING",
+              "postal_code": "85016",
               "records_count": 35000,
               "revenue": 8800000,
               "sprinklered": "MISSING",
               "state": "AZ",
+              "street": "2394 E Camelback Rd Ste 600",
               "year_built": "MISSING",
               "year_started": 2005,
               "lines": [
@@ -2136,7 +2184,7 @@
               ],
               "naics": "541110"
             },
-            "naics_title": "",
+            "naics_title": "Offices of Lawyers",
             "held": {},
             "markets": {
               "cyber": [
@@ -2160,7 +2208,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0045,
+          "latency_s": 0.0052,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2199,10 +2247,12 @@
               "loss_runs": false,
               "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "11201",
               "records_count": 40000,
               "revenue": 3200000,
               "sprinklered": "MISSING",
               "state": "NY",
+              "street": "55 Washington St Ste 400",
               "year_built": "MISSING",
               "year_started": 2016,
               "lines": [
@@ -2211,7 +2261,7 @@
               ],
               "naics": "541810"
             },
-            "naics_title": "",
+            "naics_title": "Advertising Agencies",
             "held": {},
             "markets": {
               "cyber": [
@@ -2242,7 +2292,7 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0044,
+          "latency_s": 0.0051,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2281,10 +2331,12 @@
               "loss_runs": false,
               "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "99201",
               "records_count": 45000,
               "revenue": 14000000,
               "sprinklered": "MISSING",
               "state": "WA",
+              "street": "801 W Riverside Ave",
               "year_built": "MISSING",
               "year_started": 2009,
               "lines": [
@@ -2292,7 +2344,7 @@
               ],
               "naics": "621340"
             },
-            "naics_title": "",
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
             "held": {},
             "markets": {
               "cyber": [
@@ -2317,7 +2369,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0045,
+          "latency_s": 0.0052,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2356,10 +2408,12 @@
               "loss_runs": false,
               "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "78701",
               "records_count": 2400000,
               "revenue": 52000000,
               "sprinklered": "MISSING",
               "state": "TX",
+              "street": "500 W 2nd St Ste 1900",
               "year_built": "MISSING",
               "year_started": 2014,
               "lines": [
@@ -2368,7 +2422,7 @@
               ],
               "naics": "513210"
             },
-            "naics_title": "",
+            "naics_title": "Software Publishers",
             "held": {},
             "markets": {
               "cyber": [
@@ -2395,7 +2449,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0044,
+          "latency_s": 0.0052,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2434,10 +2488,12 @@
               "loss_runs": false,
               "mfa": true,
               "payroll": "MISSING",
+              "postal_code": "80202",
               "records_count": 9500,
               "revenue": 2100000,
               "sprinklered": "MISSING",
               "state": "CO",
+              "street": "1801 California St Ste 2400",
               "year_built": "MISSING",
               "year_started": 2010,
               "lines": [
@@ -2446,7 +2502,7 @@
               ],
               "naics": "541211"
             },
-            "naics_title": "",
+            "naics_title": "Offices of Certified Public Accountants",
             "held": {},
             "markets": {
               "cyber": [

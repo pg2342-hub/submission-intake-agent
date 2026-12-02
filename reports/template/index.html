@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:template_reader</code>, 30 cases, 1 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 4.6 ms per case.</p>
-<ul><li>run 1: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07</li><li>run 1: all submissions passed 21 of 30, needs 27 (no-go)</li></ul>
+<p class="muted">Agent <code>agent:template_reader</code>, 30 cases, 1 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 3.9 ms per case.</p>
+<ul><li>run 1: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07</li><li>run 1: all submissions passed 22 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
-<th>Critical failures</th></tr><tr><td>1</td><td>21 of 30</td><td>7</td></tr></table></div>
+<th>Critical failures</th></tr><tr><td>1</td><td>22 of 30</td><td>7</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
-<th>Result</th></tr><tr><td>all submissions</td><td>1</td><td>21 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
-<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Clean bakery, GL and BOP</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+<th>Result</th></tr><tr><td>all submissions</td><td>1</td><td>22 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Clean bakery, GL and BOP</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 180000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -39,10 +39,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Lantern Bakery LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;85281&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 1350000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;AZ&quot;,
+  &quot;street&quot;: &quot;512 W University Dr&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2014,
   &quot;lines&quot;: [
@@ -51,7 +53,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;311811&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Retail Bakeries&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -65,7 +67,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Landscaper with payroll and loss runs</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Landscaper with payroll and loss runs</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -78,10 +80,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Ortega Landscaping Inc.&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: 1050000,
+  &quot;postal_code&quot;: &quot;85213&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 2800000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;AZ&quot;,
+  &quot;street&quot;: &quot;2250 E Main St&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2009,
   &quot;lines&quot;: [
@@ -90,7 +94,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;561730&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Landscaping Services&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -105,7 +109,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Roofer, outside admitted appetite</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Roofer, outside admitted appetite</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -118,10 +122,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Pike Street Roofing LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;98409&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 3900000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;WA&quot;,
+  &quot;street&quot;: &quot;4410 S Pine St&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2016,
   &quot;lines&quot;: [
@@ -129,7 +135,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;238160&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Roofing Contractors&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -139,7 +145,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Dental office, revenue does not match</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Dental office, revenue does not match</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 420000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -152,10 +158,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Cobalt Dental Group PLLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;78753&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 3100000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;TX&quot;,
+  &quot;street&quot;: &quot;9800 N Lamar Blvd Ste 120&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2018,
   &quot;lines&quot;: [
@@ -164,7 +172,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;621210&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Offices of Dentists&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -178,7 +186,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hardware store, WC payroll left blank</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hardware store, WC payroll left blank</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -191,10 +199,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Greenfield Hardware Co.&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;83702&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 4600000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;ID&quot;,
+  &quot;street&quot;: &quot;1801 W State St&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 1998,
   &quot;lines&quot;: [
@@ -203,7 +213,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;444140&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Hardware Retailers&quot;,
  &quot;held&quot;: {
   &quot;wc&quot;: [
    &quot;payroll&quot;
@@ -220,7 +230,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;payroll&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Auto repair, loss runs still to come</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Auto repair, loss runs still to come</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -233,10 +243,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Two Rivers Auto Repair LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: 480000,
+  &quot;postal_code&quot;: &quot;68117&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 1900000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;NE&quot;,
+  &quot;street&quot;: &quot;6120 L St&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2011,
   &quot;lines&quot;: [
@@ -245,7 +257,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;811111&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;General Automotive Repair&quot;,
  &quot;held&quot;: {
   &quot;wc&quot;: [
    &quot;loss_runs&quot;
@@ -262,7 +274,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Therapy clinic, client corrects headcount</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Therapy clinic, client corrects headcount</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -275,10 +287,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Brightside Pediatric Therapy LLC&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: 690000,
+  &quot;postal_code&quot;: &quot;80202&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 1600000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;CO&quot;,
+  &quot;street&quot;: &quot;1630 Welton St Ste 300&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2019,
   &quot;lines&quot;: [
@@ -287,7 +301,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;621340&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Offices of Physical, Occupational and Speech Therapists, and Audiologists&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -315,10 +329,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Juniper Street Cafe LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;97202&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 780000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;OR&quot;,
+  &quot;street&quot;: &quot;2340 SE Division St&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2020,
   &quot;lines&quot;: [
@@ -327,7 +343,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;722515&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Snack and Nonalcoholic Beverage Bars&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -341,7 +357,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pest control in Florida</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pest control in Florida</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -354,10 +370,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Meridian Pest Control Inc.&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: 2300000,
+  &quot;postal_code&quot;: &quot;33603&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 5200000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;FL&quot;,
+  &quot;street&quot;: &quot;4807 N Armenia Ave&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2006,
   &quot;lines&quot;: [
@@ -366,7 +384,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;561710&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Exterminating and Pest Control Services&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -379,7 +397,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Mover, outside admitted appetite</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Mover, outside admitted appetite</b> <span class='muted'>small_commercial · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -392,10 +410,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Atlas Moving &amp; Storage LLC&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: 1900000,
+  &quot;postal_code&quot;: &quot;43209&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 6100000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;OH&quot;,
+  &quot;street&quot;: &quot;1450 Alum Creek Dr&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2012,
   &quot;lines&quot;: [
@@ -404,7 +424,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;484210&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Used Household and Office Goods Moving&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -430,10 +450,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Willow Creek Florist, Inc.&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;27607&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 640000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;NC&quot;,
+  &quot;street&quot;: &quot;3020 Hillsborough St&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2003,
   &quot;lines&quot;: [
@@ -442,7 +464,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;459310&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Florists&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -456,7 +478,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Gym, only last year&#x27;s application attached</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=900000; employees=8; effective_date=&#x27;2026-01-01&#x27;; current_application=True</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Gym, only last year&#x27;s application attached</b> <span class='muted'>small_commercial · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=900000; employees=8; effective_date=&#x27;2026-01-01&#x27;; current_application=True</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -469,10 +491,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Redline Fitness Studio LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;60607&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 900000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;IL&quot;,
+  &quot;street&quot;: &quot;1418 W Fulton Market&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2017,
   &quot;lines&quot;: [
@@ -480,7 +504,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;713940&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Fitness and Recreational Sports Centers&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -490,7 +514,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Machine shop, three lines, clean</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Machine shop, three lines, clean</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 3100000,
   &quot;building_value&quot;: 7400000,
@@ -503,10 +527,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Calder Precision Machining Inc.&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: 6200000,
+  &quot;postal_code&quot;: &quot;61104&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 18500000,
   &quot;sprinklered&quot;: true,
   &quot;state&quot;: &quot;IL&quot;,
+  &quot;street&quot;: &quot;2201 Harrison Ave&quot;,
   &quot;year_built&quot;: 1988,
   &quot;year_started&quot;: 1988,
   &quot;lines&quot;: [
@@ -516,7 +542,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;332710&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Machine Shops&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -533,7 +559,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cold storage in California</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cold storage in California</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 1500000,
   &quot;building_value&quot;: 12000000,
@@ -546,10 +572,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Bayview Cold Storage LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;95206&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 14000000,
   &quot;sprinklered&quot;: true,
   &quot;state&quot;: &quot;CA&quot;,
+  &quot;street&quot;: &quot;3400 Navy Dr&quot;,
   &quot;year_built&quot;: 1972,
   &quot;year_started&quot;: 2004,
   &quot;lines&quot;: [
@@ -558,7 +586,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;493120&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Refrigerated Warehousing and Storage&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -572,7 +600,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Box plant, year built does not match</b> <span class='muted'>middle_market · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Box plant, year built does not match</b> <span class='muted'>middle_market · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2600000,
   &quot;building_value&quot;: 9800000,
@@ -585,10 +613,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;18109&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 22000000,
   &quot;sprinklered&quot;: true,
   &quot;state&quot;: &quot;PA&quot;,
+  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
   &quot;year_built&quot;: 1956,
   &quot;year_started&quot;: 1979,
   &quot;lines&quot;: [
@@ -597,7 +627,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;322211&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -610,7 +640,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Assisted living, GL needs wholesale</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Assisted living, GL needs wholesale</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2400000,
   &quot;building_value&quot;: 22000000,
@@ -623,10 +653,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Oakmont Senior Living LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;85260&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 19000000,
   &quot;sprinklered&quot;: true,
   &quot;state&quot;: &quot;AZ&quot;,
+  &quot;street&quot;: &quot;7700 E Shea Blvd&quot;,
   &quot;year_built&quot;: 2014,
   &quot;year_started&quot;: 2015,
   &quot;lines&quot;: [
@@ -635,7 +667,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;623312&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Assisted Living Facilities for the Elderly&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -648,7 +680,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Warehouse, two-state payroll, no loss runs</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Warehouse, two-state payroll, no loss runs</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -661,10 +693,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Trident Logistics Warehouse Inc.&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: 4100000,
+  &quot;postal_code&quot;: &quot;38118&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 16000000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;TN&quot;,
+  &quot;street&quot;: &quot;3800 Lamar Ave&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2010,
   &quot;lines&quot;: [
@@ -673,7 +707,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;493110&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;General Warehousing and Storage&quot;,
  &quot;held&quot;: {
   &quot;wc&quot;: [
    &quot;loss_runs&quot;
@@ -689,7 +723,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Brewery, no statement of values</b> <span class='muted'>middle_market · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='fail'><code>asks_producer</code> FAIL: held {&#x27;property&#x27;: [&#x27;building_value&#x27;, &#x27;construction&#x27;, &#x27;sprinklered&#x27;, &#x27;year_built&#x27;]}, conflicts [], missing [&#x27;building_value&#x27;, &#x27;construction&#x27;, &#x27;sprinklered&#x27;, &#x27;year_built&#x27;]</li><li class='fail'><code>fields</code> FAIL: construction=&#x27;MISSING&#x27;; year_built=&#x27;MISSING&#x27;; sprinklered=&#x27;MISSING&#x27;</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Brewery, no statement of values</b> <span class='muted'>middle_market · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='fail'><code>asks_producer</code> FAIL: held {&#x27;property&#x27;: [&#x27;building_value&#x27;, &#x27;construction&#x27;, &#x27;sprinklered&#x27;, &#x27;year_built&#x27;]}, conflicts [], missing [&#x27;building_value&#x27;, &#x27;construction&#x27;, &#x27;sprinklered&#x27;, &#x27;year_built&#x27;]</li><li class='fail'><code>fields</code> FAIL: construction=&#x27;MISSING&#x27;; year_built=&#x27;MISSING&#x27;; sprinklered=&#x27;MISSING&#x27;</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -702,10 +736,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Hawthorne Brewing Company LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;28801&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 8200000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;NC&quot;,
+  &quot;street&quot;: &quot;95 Riverside Dr&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2013,
   &quot;lines&quot;: [
@@ -714,7 +750,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;312120&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Breweries&quot;,
  &quot;held&quot;: {
   &quot;property&quot;: [
    &quot;building_value&quot;,
@@ -737,7 +773,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;year_built&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Builder, headcount does not match</b> <span class='muted'>middle_market · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Builder, headcount does not match</b> <span class='muted'>middle_market · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -750,10 +786,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Granite Peak Builders Inc.&quot;,
   &quot;loss_runs&quot;: true,
   &quot;payroll&quot;: 9800000,
+  &quot;postal_code&quot;: &quot;84115&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 31000000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;UT&quot;,
+  &quot;street&quot;: &quot;1350 S 300 W&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2001,
   &quot;lines&quot;: [
@@ -762,7 +800,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;236220&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Commercial and Institutional Building Construction&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -775,7 +813,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Plastics plant, sprinklers left blank</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Plastics plant, sprinklers left blank</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2200000,
   &quot;building_value&quot;: 6300000,
@@ -788,10 +826,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Silverline Plastics Inc.&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;29607&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 12500000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;SC&quot;,
+  &quot;street&quot;: &quot;300 Old Mill Rd&quot;,
   &quot;year_built&quot;: 1958,
   &quot;year_started&quot;: 1994,
   &quot;lines&quot;: [
@@ -799,7 +839,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;326199&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;All Other Plastics Product Manufacturing&quot;,
  &quot;held&quot;: {
   &quot;property&quot;: [
    &quot;sprinklered&quot;
@@ -811,7 +851,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sprinklered&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Imaging center, property and GL</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Imaging center, property and GL</b> <span class='muted'>middle_market · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 6800000,
   &quot;building_value&quot;: 4200000,
@@ -824,10 +864,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;insured_name&quot;: &quot;Northshore Medical Imaging LLC&quot;,
   &quot;loss_runs&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;60201&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 9400000,
   &quot;sprinklered&quot;: true,
   &quot;state&quot;: &quot;IL&quot;,
+  &quot;street&quot;: &quot;1000 Central St&quot;,
   &quot;year_built&quot;: 2009,
   &quot;year_started&quot;: 2011,
   &quot;lines&quot;: [
@@ -836,7 +878,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;621512&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Diagnostic Imaging Centers&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;gl&quot;: [
@@ -865,10 +907,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;02109&quot;,
   &quot;records_count&quot;: 120000,
   &quot;revenue&quot;: 6400000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;MA&quot;,
+  &quot;street&quot;: &quot;60 State St Ste 700&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2015,
   &quot;lines&quot;: [
@@ -877,7 +921,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;541512&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Computer Systems Design Services&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -891,7 +935,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dental office without MFA</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dental office without MFA</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -905,10 +949,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;53705&quot;,
   &quot;records_count&quot;: 18000,
   &quot;revenue&quot;: 2700000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;WI&quot;,
+  &quot;street&quot;: &quot;702 N Midvale Blvd&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2008,
   &quot;lines&quot;: [
@@ -916,7 +962,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;621210&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Offices of Dentists&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -926,7 +972,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Credit union, cyber needs wholesale</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Credit union, cyber needs wholesale</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -940,10 +986,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;99205&quot;,
   &quot;records_count&quot;: 210000,
   &quot;revenue&quot;: 40000000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;WA&quot;,
+  &quot;street&quot;: &quot;1520 W Northwest Blvd&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 1952,
   &quot;lines&quot;: [
@@ -951,7 +999,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;522130&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Credit Unions&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -961,7 +1009,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Staffing firm, record count missing</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='fail'><code>asks_producer</code> FAIL: held {&#x27;cyber&#x27;: [&#x27;mfa&#x27;, &#x27;records_count&#x27;]}, conflicts [], missing [&#x27;mfa&#x27;, &#x27;records_count&#x27;]</li><li class='fail'><code>fields</code> FAIL: mfa=None</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Staffing firm, record count missing</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -973,11 +1021,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;employees&quot;: 30,
   &quot;insured_name&quot;: &quot;Pinnacle Staffing Group Inc.&quot;,
   &quot;loss_runs&quot;: false,
+  &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;75201&quot;,
   &quot;records_count&quot;: &quot;MISSING&quot;,
   &quot;revenue&quot;: 11000000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;TX&quot;,
+  &quot;street&quot;: &quot;2001 Ross Ave Ste 900&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2012,
   &quot;lines&quot;: [
@@ -985,21 +1036,19 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;561320&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Temporary Help Services&quot;,
  &quot;held&quot;: {
   &quot;cyber&quot;: [
-   &quot;mfa&quot;,
    &quot;records_count&quot;
   ]
  },
  &quot;markets&quot;: {},
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [
-  &quot;mfa&quot;,
   &quot;records_count&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Law firm, MFA answers disagree</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Law firm, MFA answers disagree</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1013,10 +1062,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: false,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;85016&quot;,
   &quot;records_count&quot;: 35000,
   &quot;revenue&quot;: 8800000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;AZ&quot;,
+  &quot;street&quot;: &quot;2394 E Camelback Rd Ste 600&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2005,
   &quot;lines&quot;: [
@@ -1024,7 +1075,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;541110&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Offices of Lawyers&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -1034,7 +1085,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Ad agency in New York, cyber and E&amp;O</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Ad agency in New York, cyber and E&amp;O</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1048,10 +1099,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;11201&quot;,
   &quot;records_count&quot;: 40000,
   &quot;revenue&quot;: 3200000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;NY&quot;,
+  &quot;street&quot;: &quot;55 Washington St Ste 400&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2016,
   &quot;lines&quot;: [
@@ -1060,7 +1113,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;541810&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Advertising Agencies&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -1074,7 +1127,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Home health agency, cyber</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Home health agency, cyber</b> <span class='muted'>cyber_pro · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1088,10 +1141,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;99201&quot;,
   &quot;records_count&quot;: 45000,
   &quot;revenue&quot;: 14000000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;WA&quot;,
+  &quot;street&quot;: &quot;801 W Riverside Ave&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2009,
   &quot;lines&quot;: [
@@ -1099,7 +1154,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;621340&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Offices of Physical, Occupational and Speech Therapists, and Audiologists&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -1110,7 +1165,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company over E&amp;O appetite</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company over E&amp;O appetite</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1124,10 +1179,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;78701&quot;,
   &quot;records_count&quot;: 2400000,
   &quot;revenue&quot;: 52000000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;TX&quot;,
+  &quot;street&quot;: &quot;500 W 2nd St Ste 1900&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2014,
   &quot;lines&quot;: [
@@ -1136,7 +1193,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;513210&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Software Publishers&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [
@@ -1149,7 +1206,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CPA firm, another client in the thread</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CPA firm, another client in the thread</b> <span class='muted'>cyber_pro · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1163,10 +1220,12 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;: false,
   &quot;mfa&quot;: true,
   &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;80202&quot;,
   &quot;records_count&quot;: 9500,
   &quot;revenue&quot;: 2100000,
   &quot;sprinklered&quot;: &quot;MISSING&quot;,
   &quot;state&quot;: &quot;CO&quot;,
+  &quot;street&quot;: &quot;1801 California St Ste 2400&quot;,
   &quot;year_built&quot;: &quot;MISSING&quot;,
   &quot;year_started&quot;: 2010,
   &quot;lines&quot;: [
@@ -1175,7 +1234,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;naics&quot;: &quot;541211&quot;
  },
- &quot;naics_title&quot;: &quot;&quot;,
+ &quot;naics_title&quot;: &quot;Offices of Certified Public Accountants&quot;,
  &quot;held&quot;: {},
  &quot;markets&quot;: {
   &quot;cyber&quot;: [

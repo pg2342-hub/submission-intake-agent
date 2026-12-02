@@ -236,7 +236,7 @@ CASES = [
 
 
 def write_pdf(path: Path, forms: list[dict]) -> None:
-    c = canvas.Canvas(str(path), pagesize=letter)
+    c = canvas.Canvas(str(path), pagesize=letter, invariant=1)
     for form in forms:
         y = 740
         c.setFont("Helvetica-Bold", 14)
@@ -264,7 +264,9 @@ def main() -> None:
         (d / "email.txt").write_text(header + case["email"] + "\n", encoding="utf-8")
         for fname, forms in case["files"].items():
             write_pdf(d / fname, forms)
-        truth = dict(case["truth"], naics=case["naics"][0])
+        form = next(f for forms in case["files"].values() for f in forms if f["title"] == "Commercial Insurance Application")
+        boxes = dict(form["rows"])
+        truth = dict(case["truth"], naics=case["naics"][0], street=boxes["Mailing address"], postal_code=boxes["City, state, ZIP"].split()[-1])
         expected = {"fields": truth, "naics_ok": case["naics"], "also_ok": case.get("also_ok", {}), **pb.route(truth)}
         rows.append({"id": case["id"], "input": {"id": case["id"]}, "expected": expected, "group": case["team"], "title": case["title"]})
     (ROOT / "data" / "eval_cases.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")

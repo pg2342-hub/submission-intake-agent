@@ -21,6 +21,7 @@ REF = ROOT / "data" / "reference"
 SPEC = "https://stoplight.io/api/v1/projects/heraldapi/heraldapi/nodes/reference/HeraldAPI.v1.yaml?deref=optimizedBundle"
 MOCK = "https://stoplight.io/mocks/heraldapi/heraldapi/7897565"
 NAICS = "https://www.census.gov/naics/2022NAICS/6-digit_2022_Codes.xlsx"
+CROSSWALK = "https://www.census.gov/naics/concordances/2022_to_2017_NAICS.xlsx"
 
 
 def get(url: str) -> tuple[int, bytes]:
@@ -50,6 +51,19 @@ def main() -> None:
         w = csv.writer(f)
         w.writerow(["code", "title"])
         w.writerows(sorted(set(rows)))
+    status, body = get(CROSSWALK)
+    assert status == 200, f"crosswalk: HTTP {status}"
+    ws = openpyxl.load_workbook(io.BytesIO(body), read_only=True).active
+    pairs = set()
+    for r in ws.iter_rows(values_only=True):
+        cells = [str(c).strip() for c in r if c is not None]
+        codes = [c for c in cells if c.isdigit() and len(c) == 6]
+        if len(codes) >= 2:
+            pairs.add((codes[0], codes[1]))
+    with (ROOT / "data" / "naics_2022_to_2017.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["naics_2022", "naics_2017"])
+        w.writerows(sorted(pairs))
     print(f"spec {len(body)} bytes, {len(rows)} NAICS codes, mock {[p['status'] for p in probes.values()]}")
 
 
