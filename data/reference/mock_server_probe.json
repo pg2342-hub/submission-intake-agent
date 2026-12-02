@@ -1,0 +1,18 @@
+{
+  "checked": "2026-12-02",
+  "base": "https://stoplight.io/mocks/heraldapi/heraldapi/7897565",
+  "probes": {
+    "/products": {
+      "status": 404,
+      "body": "{\"name\":\"https://stoplight.io/prism/errors#NOT_FOUND\",\"status\":404,\"detail\":\"There is no document associated with such projectId/nodeId.\",\"additional\":{\"workspaceSlug\":\"heraldapi\",\"projectSlug\":\"heraldapi\",\"url\":\"/products\",\"dynamic\":false}}"
+    },
+    "/classifications/naics_index_entries?naics_2017_6_digit=311811": {
+      "status": 404,
+      "body": "{\"name\":\"https://stoplight.io/prism/errors#NOT_FOUND\",\"status\":404,\"detail\":\"There is no document associated with such projectId/nodeId.\",\"additional\":{\"workspaceSlug\":\"heraldapi\",\"projectSlug\":\"heraldapi\",\"url\":\"/classifications/naics_index_entries\",\"dynamic\":false}}"
+    },
+    "/risk_parameters": {
+      "status": 404,
+      "body": "{\"name\":\"https://stoplight.io/prism/errors#NOT_FOUND\",\"status\":404,\"detail\":\"There is no document associated with such projectId/nodeId.\",\"additional\":{\"workspaceSlug\":\"heraldapi\",\"projectSlug\":\"heraldapi\",\"url\":\"/risk_parameters\",\"dynamic\":false}}"
+    }
+  }
+}
