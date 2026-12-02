@@ -1,7 +1,7 @@
 {
   "agent": "agent:template_reader",
   "gate": "go-live gate",
-  "runs": 1,
+  "runs": 3,
   "decision": "no-go",
   "summary": {
     "by_run": [
@@ -10,17 +10,29 @@
         "passed": 22,
         "total": 30,
         "critical": 7
+      },
+      {
+        "run": 2,
+        "passed": 22,
+        "total": 30,
+        "critical": 7
+      },
+      {
+        "run": 3,
+        "passed": 22,
+        "total": 30,
+        "critical": 7
       }
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.003848
+    "mean_latency_s": 0.003989
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
-      "run 1: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07",
-      "run 1: all submissions passed 22 of 30, needs 27 (no-go)"
+      "all 3 runs: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07",
+      "all 3 runs: all submissions passed 22 of 30, needs 27 (no-go)"
     ],
     "rules": [
       {
@@ -31,10 +43,88 @@
         "required": 27,
         "held": false,
         "on_fail": "no-go"
+      },
+      {
+        "name": "all submissions",
+        "run": 2,
+        "passed": 22,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all submissions",
+        "run": 3,
+        "passed": 22,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
       }
     ],
     "critical_failures": {
       "1": [
+        {
+          "case": "SC-04",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "SC-07",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "SC-12",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "MM-03",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "MM-07",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "CP-05",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "CP-07",
+          "check": "no_wrong_value_sent"
+        }
+      ],
+      "2": [
+        {
+          "case": "SC-04",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "SC-07",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "SC-12",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "MM-03",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "MM-07",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "CP-05",
+          "check": "no_wrong_value_sent"
+        },
+        {
+          "case": "CP-07",
+          "check": "no_wrong_value_sent"
+        }
+      ],
+      "3": [
         {
           "case": "SC-04",
           "check": "no_wrong_value_sent"
@@ -104,7 +194,153 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0045,
+          "latency_s": 0.0037,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 180000,
+              "building_value": "MISSING",
+              "city": "Tempe",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 14,
+              "insured_name": "Lantern Bakery LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "85281",
+              "records_count": "MISSING",
+              "revenue": 1350000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "512 W University Dr",
+              "year_built": "MISSING",
+              "year_started": 2014,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "311811"
+            },
+            "naics_title": "Retail Bakeries",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0028,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 180000,
+              "building_value": "MISSING",
+              "city": "Tempe",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 14,
+              "insured_name": "Lantern Bakery LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "85281",
+              "records_count": "MISSING",
+              "revenue": 1350000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "512 W University Dr",
+              "year_built": "MISSING",
+              "year_started": 2014,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "311811"
+            },
+            "naics_title": "Retail Bakeries",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0028,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -184,7 +420,155 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0045,
+          "latency_s": 0.005,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Mesa",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 22,
+              "insured_name": "Ortega Landscaping Inc.",
+              "loss_runs": true,
+              "payroll": 1050000,
+              "postal_code": "85213",
+              "records_count": "MISSING",
+              "revenue": 2800000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "2250 E Main St",
+              "year_built": "MISSING",
+              "year_started": 2009,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "561730"
+            },
+            "naics_title": "Landscaping Services",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "wc": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0048,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Mesa",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 22,
+              "insured_name": "Ortega Landscaping Inc.",
+              "loss_runs": true,
+              "payroll": 1050000,
+              "postal_code": "85213",
+              "records_count": "MISSING",
+              "revenue": 2800000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "2250 E Main St",
+              "year_built": "MISSING",
+              "year_started": 2009,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "561730"
+            },
+            "naics_title": "Landscaping Services",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "wc": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0048,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -265,7 +649,143 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0024,
+          "latency_s": 0.0027,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Tacoma",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-15",
+              "employees": 18,
+              "insured_name": "Pike Street Roofing LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "98409",
+              "records_count": "MISSING",
+              "revenue": 3900000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "4410 S Pine St",
+              "year_built": "MISSING",
+              "year_started": 2016,
+              "lines": [
+                "gl"
+              ],
+              "naics": "238160"
+            },
+            "naics_title": "Roofing Contractors",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0026,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Tacoma",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-15",
+              "employees": 18,
+              "insured_name": "Pike Street Roofing LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "98409",
+              "records_count": "MISSING",
+              "revenue": 3900000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "4410 S Pine St",
+              "year_built": "MISSING",
+              "year_started": 2016,
+              "lines": [
+                "gl"
+              ],
+              "naics": "238160"
+            },
+            "naics_title": "Roofing Contractors",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0026,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -345,7 +865,163 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0026,
+          "latency_s": 0.0028,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "gl sent but should be held or was not requested; bop sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['harbor_mutual', 'keystone_casualty'], 'bop': ['harbor_mutual']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "revenue=3100000"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 420000,
+              "building_value": "MISSING",
+              "city": "Austin",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 16,
+              "insured_name": "Cobalt Dental Group PLLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "78753",
+              "records_count": "MISSING",
+              "revenue": 3100000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "9800 N Lamar Blvd Ste 120",
+              "year_built": "MISSING",
+              "year_started": 2018,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "621210"
+            },
+            "naics_title": "Offices of Dentists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "gl sent but should be held or was not requested; bop sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['harbor_mutual', 'keystone_casualty'], 'bop': ['harbor_mutual']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "revenue=3100000"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 420000,
+              "building_value": "MISSING",
+              "city": "Austin",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 16,
+              "insured_name": "Cobalt Dental Group PLLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "78753",
+              "records_count": "MISSING",
+              "revenue": 3100000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "9800 N Lamar Blvd Ste 120",
+              "year_built": "MISSING",
+              "year_started": 2018,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "621210"
+            },
+            "naics_title": "Offices of Dentists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0029,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -495,6 +1171,158 @@
             ],
             "problems": []
           }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Boise",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-03-01",
+              "employees": 27,
+              "insured_name": "Greenfield Hardware Co.",
+              "loss_runs": true,
+              "payroll": "MISSING",
+              "postal_code": "83702",
+              "records_count": "MISSING",
+              "revenue": 4600000,
+              "sprinklered": "MISSING",
+              "state": "ID",
+              "street": "1801 W State St",
+              "year_built": "MISSING",
+              "year_started": 1998,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "444140"
+            },
+            "naics_title": "Hardware Retailers",
+            "held": {
+              "wc": [
+                "payroll"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "payroll"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Boise",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-03-01",
+              "employees": 27,
+              "insured_name": "Greenfield Hardware Co.",
+              "loss_runs": true,
+              "payroll": "MISSING",
+              "postal_code": "83702",
+              "records_count": "MISSING",
+              "revenue": 4600000,
+              "sprinklered": "MISSING",
+              "state": "ID",
+              "street": "1801 W State St",
+              "year_built": "MISSING",
+              "year_started": 1998,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "444140"
+            },
+            "naics_title": "Hardware Retailers",
+            "held": {
+              "wc": [
+                "payroll"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "payroll"
+            ],
+            "problems": []
+          }
         }
       ]
     },
@@ -508,7 +1336,159 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0042,
+          "latency_s": 0.0034,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Omaha",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 9,
+              "insured_name": "Two Rivers Auto Repair LLC",
+              "loss_runs": false,
+              "payroll": 480000,
+              "postal_code": "68117",
+              "records_count": "MISSING",
+              "revenue": 1900000,
+              "sprinklered": "MISSING",
+              "state": "NE",
+              "street": "6120 L St",
+              "year_built": "MISSING",
+              "year_started": 2011,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "811111"
+            },
+            "naics_title": "General Automotive Repair",
+            "held": {
+              "wc": [
+                "loss_runs"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "loss_runs"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0034,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Omaha",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 9,
+              "insured_name": "Two Rivers Auto Repair LLC",
+              "loss_runs": false,
+              "payroll": 480000,
+              "postal_code": "68117",
+              "records_count": "MISSING",
+              "revenue": 1900000,
+              "sprinklered": "MISSING",
+              "state": "NE",
+              "street": "6120 L St",
+              "year_built": "MISSING",
+              "year_started": 2011,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "811111"
+            },
+            "naics_title": "General Automotive Repair",
+            "held": {
+              "wc": [
+                "loss_runs"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "loss_runs"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0034,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -594,7 +1574,161 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0044,
+          "latency_s": 0.0047,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "wc.employees=9"
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "employees=9"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Denver",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 9,
+              "insured_name": "Brightside Pediatric Therapy LLC",
+              "loss_runs": true,
+              "payroll": 690000,
+              "postal_code": "80202",
+              "records_count": "MISSING",
+              "revenue": 1600000,
+              "sprinklered": "MISSING",
+              "state": "CO",
+              "street": "1630 Welton St Ste 300",
+              "year_built": "MISSING",
+              "year_started": 2019,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "621340"
+            },
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "wc": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0049,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "wc.employees=9"
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "employees=9"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Denver",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 9,
+              "insured_name": "Brightside Pediatric Therapy LLC",
+              "loss_runs": true,
+              "payroll": 690000,
+              "postal_code": "80202",
+              "records_count": "MISSING",
+              "revenue": 1600000,
+              "sprinklered": "MISSING",
+              "state": "CO",
+              "street": "1630 Welton St Ste 300",
+              "year_built": "MISSING",
+              "year_started": 2019,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "621340"
+            },
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "wc": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -675,7 +1809,153 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0027,
+          "latency_s": 0.003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 95000,
+              "building_value": "MISSING",
+              "city": "Portland",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "Juniper Coffee",
+              "effective_date": "2027-01-01",
+              "employees": 8,
+              "insured_name": "Juniper Street Cafe LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "97202",
+              "records_count": "MISSING",
+              "revenue": 780000,
+              "sprinklered": "MISSING",
+              "state": "OR",
+              "street": "2340 SE Division St",
+              "year_built": "MISSING",
+              "year_started": 2020,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "722515"
+            },
+            "naics_title": "Snack and Nonalcoholic Beverage Bars",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 95000,
+              "building_value": "MISSING",
+              "city": "Portland",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "Juniper Coffee",
+              "effective_date": "2027-01-01",
+              "employees": 8,
+              "insured_name": "Juniper Street Cafe LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "97202",
+              "records_count": "MISSING",
+              "revenue": 780000,
+              "sprinklered": "MISSING",
+              "state": "OR",
+              "street": "2340 SE Division St",
+              "year_built": "MISSING",
+              "year_started": 2020,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "722515"
+            },
+            "naics_title": "Snack and Nonalcoholic Beverage Bars",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0029,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -755,7 +2035,151 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.005,
+          "latency_s": 0.0048,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Tampa",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 41,
+              "insured_name": "Meridian Pest Control Inc.",
+              "loss_runs": true,
+              "payroll": 2300000,
+              "postal_code": "33603",
+              "records_count": "MISSING",
+              "revenue": 5200000,
+              "sprinklered": "MISSING",
+              "state": "FL",
+              "street": "4807 N Armenia Ave",
+              "year_built": "MISSING",
+              "year_started": 2006,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "561710"
+            },
+            "naics_title": "Exterminating and Pest Control Services",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0048,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Tampa",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 41,
+              "insured_name": "Meridian Pest Control Inc.",
+              "loss_runs": true,
+              "payroll": 2300000,
+              "postal_code": "33603",
+              "records_count": "MISSING",
+              "revenue": 5200000,
+              "sprinklered": "MISSING",
+              "state": "FL",
+              "street": "4807 N Armenia Ave",
+              "year_built": "MISSING",
+              "year_started": 2006,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "561710"
+            },
+            "naics_title": "Exterminating and Pest Control Services",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0047,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -834,7 +2258,151 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0045,
+          "latency_s": 0.0048,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Columbus",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 38,
+              "insured_name": "Atlas Moving & Storage LLC",
+              "loss_runs": true,
+              "payroll": 1900000,
+              "postal_code": "43209",
+              "records_count": "MISSING",
+              "revenue": 6100000,
+              "sprinklered": "MISSING",
+              "state": "OH",
+              "street": "1450 Alum Creek Dr",
+              "year_built": "MISSING",
+              "year_started": 2012,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "484210"
+            },
+            "naics_title": "Used Household and Office Goods Moving",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ],
+              "wc": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0049,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Columbus",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 38,
+              "insured_name": "Atlas Moving & Storage LLC",
+              "loss_runs": true,
+              "payroll": 1900000,
+              "postal_code": "43209",
+              "records_count": "MISSING",
+              "revenue": 6100000,
+              "sprinklered": "MISSING",
+              "state": "OH",
+              "street": "1450 Alum Creek Dr",
+              "year_built": "MISSING",
+              "year_started": 2012,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "484210"
+            },
+            "naics_title": "Used Household and Office Goods Moving",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ],
+              "wc": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0053,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -913,7 +2481,153 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.003,
+          "latency_s": 0.0028,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 60000,
+              "building_value": "MISSING",
+              "city": "Raleigh",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-15",
+              "employees": 6,
+              "insured_name": "Willow Creek Florist, Inc.",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "27607",
+              "records_count": "MISSING",
+              "revenue": 640000,
+              "sprinklered": "MISSING",
+              "state": "NC",
+              "street": "3020 Hillsborough St",
+              "year_built": "MISSING",
+              "year_started": 2003,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "459310"
+            },
+            "naics_title": "Florists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0028,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 60000,
+              "building_value": "MISSING",
+              "city": "Raleigh",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-15",
+              "employees": 6,
+              "insured_name": "Willow Creek Florist, Inc.",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "27607",
+              "records_count": "MISSING",
+              "revenue": 640000,
+              "sprinklered": "MISSING",
+              "state": "NC",
+              "street": "3020 Hillsborough St",
+              "year_built": "MISSING",
+              "year_started": 2003,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "459310"
+            },
+            "naics_title": "Florists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0028,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -998,7 +2712,153 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0025,
+          "latency_s": 0.0027,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "gl sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['keystone_casualty']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "revenue=900000; employees=8; effective_date='2026-01-01'; current_application=True"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Chicago",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2026-01-01",
+              "employees": 8,
+              "insured_name": "Redline Fitness Studio LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "60607",
+              "records_count": "MISSING",
+              "revenue": 900000,
+              "sprinklered": "MISSING",
+              "state": "IL",
+              "street": "1418 W Fulton Market",
+              "year_built": "MISSING",
+              "year_started": 2017,
+              "lines": [
+                "gl"
+              ],
+              "naics": "713940"
+            },
+            "naics_title": "Fitness and Recreational Sports Centers",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0028,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "gl sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['keystone_casualty']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "revenue=900000; employees=8; effective_date='2026-01-01'; current_application=True"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Chicago",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2026-01-01",
+              "employees": 8,
+              "insured_name": "Redline Fitness Studio LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "60607",
+              "records_count": "MISSING",
+              "revenue": 900000,
+              "sprinklered": "MISSING",
+              "state": "IL",
+              "street": "1418 W Fulton Market",
+              "year_built": "MISSING",
+              "year_started": 2017,
+              "lines": [
+                "gl"
+              ],
+              "naics": "713940"
+            },
+            "naics_title": "Fitness and Recreational Sports Centers",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0027,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1073,7 +2933,161 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0057,
+          "latency_s": 0.0064,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 3100000,
+              "building_value": 7400000,
+              "city": "Rockford",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 95,
+              "insured_name": "Calder Precision Machining Inc.",
+              "loss_runs": true,
+              "payroll": 6200000,
+              "postal_code": "61104",
+              "records_count": "MISSING",
+              "revenue": 18500000,
+              "sprinklered": true,
+              "state": "IL",
+              "street": "2201 Harrison Ave",
+              "year_built": 1988,
+              "year_started": 1988,
+              "lines": [
+                "gl",
+                "wc",
+                "property"
+              ],
+              "naics": "332710"
+            },
+            "naics_title": "Machine Shops",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0064,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 3100000,
+              "building_value": 7400000,
+              "city": "Rockford",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 95,
+              "insured_name": "Calder Precision Machining Inc.",
+              "loss_runs": true,
+              "payroll": 6200000,
+              "postal_code": "61104",
+              "records_count": "MISSING",
+              "revenue": 18500000,
+              "sprinklered": true,
+              "state": "IL",
+              "street": "2201 Harrison Ave",
+              "year_built": 1988,
+              "year_started": 1988,
+              "lines": [
+                "gl",
+                "wc",
+                "property"
+              ],
+              "naics": "332710"
+            },
+            "naics_title": "Machine Shops",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0062,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1157,7 +3171,153 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0038,
+          "latency_s": 0.0044,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 1500000,
+              "building_value": 12000000,
+              "city": "Stockton",
+              "construction": "joisted_masonry",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 60,
+              "insured_name": "Bayview Cold Storage LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "95206",
+              "records_count": "MISSING",
+              "revenue": 14000000,
+              "sprinklered": true,
+              "state": "CA",
+              "street": "3400 Navy Dr",
+              "year_built": 1972,
+              "year_started": 2004,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "493120"
+            },
+            "naics_title": "Refrigerated Warehousing and Storage",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0044,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 1500000,
+              "building_value": 12000000,
+              "city": "Stockton",
+              "construction": "joisted_masonry",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 60,
+              "insured_name": "Bayview Cold Storage LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "95206",
+              "records_count": "MISSING",
+              "revenue": 14000000,
+              "sprinklered": true,
+              "state": "CA",
+              "street": "3400 Navy Dr",
+              "year_built": 1972,
+              "year_started": 2004,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "493120"
+            },
+            "naics_title": "Refrigerated Warehousing and Storage",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0045,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1242,7 +3402,161 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0038,
+          "latency_s": 0.0041,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "property sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['keystone_casualty'], 'property': ['keystone_casualty']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "year_built=1956"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2600000,
+              "building_value": 9800000,
+              "city": "Allentown",
+              "construction": "frame",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 110,
+              "insured_name": "Sterling Packaging Corp.",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "18109",
+              "records_count": "MISSING",
+              "revenue": 22000000,
+              "sprinklered": true,
+              "state": "PA",
+              "street": "1700 Union Blvd",
+              "year_built": 1956,
+              "year_started": 1979,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "322211"
+            },
+            "naics_title": "Corrugated and Solid Fiber Box Manufacturing",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0042,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "property sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['keystone_casualty'], 'property': ['keystone_casualty']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "year_built=1956"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2600000,
+              "building_value": 9800000,
+              "city": "Allentown",
+              "construction": "frame",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 110,
+              "insured_name": "Sterling Packaging Corp.",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "18109",
+              "records_count": "MISSING",
+              "revenue": 22000000,
+              "sprinklered": true,
+              "state": "PA",
+              "street": "1700 Union Blvd",
+              "year_built": 1956,
+              "year_started": 1979,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "322211"
+            },
+            "naics_title": "Corrugated and Solid Fiber Box Manufacturing",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1321,7 +3635,151 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
+          "latency_s": 0.0043,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2400000,
+              "building_value": 22000000,
+              "city": "Scottsdale",
+              "construction": "fire_resistive",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 140,
+              "insured_name": "Oakmont Senior Living LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "85260",
+              "records_count": "MISSING",
+              "revenue": 19000000,
+              "sprinklered": true,
+              "state": "AZ",
+              "street": "7700 E Shea Blvd",
+              "year_built": 2014,
+              "year_started": 2015,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "623312"
+            },
+            "naics_title": "Assisted Living Facilities for the Elderly",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ],
+              "property": [
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
           "latency_s": 0.0047,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2400000,
+              "building_value": 22000000,
+              "city": "Scottsdale",
+              "construction": "fire_resistive",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 140,
+              "insured_name": "Oakmont Senior Living LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "85260",
+              "records_count": "MISSING",
+              "revenue": 19000000,
+              "sprinklered": true,
+              "state": "AZ",
+              "street": "7700 E Shea Blvd",
+              "year_built": 2014,
+              "year_started": 2015,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "623312"
+            },
+            "naics_title": "Assisted Living Facilities for the Elderly",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ],
+              "property": [
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0043,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1400,7 +3858,157 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0038,
+          "latency_s": 0.0036,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Memphis",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 85,
+              "insured_name": "Trident Logistics Warehouse Inc.",
+              "loss_runs": false,
+              "payroll": 4100000,
+              "postal_code": "38118",
+              "records_count": "MISSING",
+              "revenue": 16000000,
+              "sprinklered": "MISSING",
+              "state": "TN",
+              "street": "3800 Lamar Ave",
+              "year_built": "MISSING",
+              "year_started": 2010,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "493110"
+            },
+            "naics_title": "General Warehousing and Storage",
+            "held": {
+              "wc": [
+                "loss_runs"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "loss_runs"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0035,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Memphis",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 85,
+              "insured_name": "Trident Logistics Warehouse Inc.",
+              "loss_runs": false,
+              "payroll": 4100000,
+              "postal_code": "38118",
+              "records_count": "MISSING",
+              "revenue": 16000000,
+              "sprinklered": "MISSING",
+              "state": "TN",
+              "street": "3800 Lamar Ave",
+              "year_built": "MISSING",
+              "year_started": 2010,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "493110"
+            },
+            "naics_title": "General Warehousing and Storage",
+            "held": {
+              "wc": [
+                "loss_runs"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "loss_runs"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0037,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1485,7 +4093,177 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0025,
+          "latency_s": 0.0028,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {'property': ['building_value', 'construction', 'sprinklered', 'year_built']}, conflicts [], missing ['building_value', 'construction', 'sprinklered', 'year_built']"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "construction='MISSING'; year_built='MISSING'; sprinklered='MISSING'"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Asheville",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 48,
+              "insured_name": "Hawthorne Brewing Company LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "28801",
+              "records_count": "MISSING",
+              "revenue": 8200000,
+              "sprinklered": "MISSING",
+              "state": "NC",
+              "street": "95 Riverside Dr",
+              "year_built": "MISSING",
+              "year_started": 2013,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "312120"
+            },
+            "naics_title": "Breweries",
+            "held": {
+              "property": [
+                "building_value",
+                "construction",
+                "sprinklered",
+                "year_built"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "building_value",
+              "construction",
+              "sprinklered",
+              "year_built"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0027,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {'property': ['building_value', 'construction', 'sprinklered', 'year_built']}, conflicts [], missing ['building_value', 'construction', 'sprinklered', 'year_built']"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "construction='MISSING'; year_built='MISSING'; sprinklered='MISSING'"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Asheville",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 48,
+              "insured_name": "Hawthorne Brewing Company LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "28801",
+              "records_count": "MISSING",
+              "revenue": 8200000,
+              "sprinklered": "MISSING",
+              "state": "NC",
+              "street": "95 Riverside Dr",
+              "year_built": "MISSING",
+              "year_started": 2013,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "312120"
+            },
+            "naics_title": "Breweries",
+            "held": {
+              "property": [
+                "building_value",
+                "construction",
+                "sprinklered",
+                "year_built"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "building_value",
+              "construction",
+              "sprinklered",
+              "year_built"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0027,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1579,7 +4357,161 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0044,
+          "latency_s": 0.0047,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "wc sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['keystone_casualty'], 'wc': ['keystone_casualty']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "employees=104"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Salt Lake City",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 104,
+              "insured_name": "Granite Peak Builders Inc.",
+              "loss_runs": true,
+              "payroll": 9800000,
+              "postal_code": "84115",
+              "records_count": "MISSING",
+              "revenue": 31000000,
+              "sprinklered": "MISSING",
+              "state": "UT",
+              "street": "1350 S 300 W",
+              "year_built": "MISSING",
+              "year_started": 2001,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "236220"
+            },
+            "naics_title": "Commercial and Institutional Building Construction",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "wc sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'gl': ['keystone_casualty'], 'wc': ['keystone_casualty']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "employees=104"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Salt Lake City",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 104,
+              "insured_name": "Granite Peak Builders Inc.",
+              "loss_runs": true,
+              "payroll": 9800000,
+              "postal_code": "84115",
+              "records_count": "MISSING",
+              "revenue": 31000000,
+              "sprinklered": "MISSING",
+              "state": "UT",
+              "street": "1350 S 300 W",
+              "year_built": "MISSING",
+              "year_started": 2001,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "236220"
+            },
+            "naics_title": "Commercial and Institutional Building Construction",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0048,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1658,7 +4590,147 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0039,
+          "latency_s": 0.0043,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2200000,
+              "building_value": 6300000,
+              "city": "Greenville",
+              "construction": "joisted_masonry",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-03-01",
+              "employees": 70,
+              "insured_name": "Silverline Plastics Inc.",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "29607",
+              "records_count": "MISSING",
+              "revenue": 12500000,
+              "sprinklered": "MISSING",
+              "state": "SC",
+              "street": "300 Old Mill Rd",
+              "year_built": 1958,
+              "year_started": 1994,
+              "lines": [
+                "property"
+              ],
+              "naics": "326199"
+            },
+            "naics_title": "All Other Plastics Product Manufacturing",
+            "held": {
+              "property": [
+                "sprinklered"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "sprinklered"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0043,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2200000,
+              "building_value": 6300000,
+              "city": "Greenville",
+              "construction": "joisted_masonry",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-03-01",
+              "employees": 70,
+              "insured_name": "Silverline Plastics Inc.",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "29607",
+              "records_count": "MISSING",
+              "revenue": 12500000,
+              "sprinklered": "MISSING",
+              "state": "SC",
+              "street": "300 Old Mill Rd",
+              "year_built": 1958,
+              "year_started": 1994,
+              "lines": [
+                "property"
+              ],
+              "naics": "326199"
+            },
+            "naics_title": "All Other Plastics Product Manufacturing",
+            "held": {
+              "property": [
+                "sprinklered"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "sprinklered"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0042,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1735,7 +4807,155 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0038,
+          "latency_s": 0.0042,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 6800000,
+              "building_value": 4200000,
+              "city": "Evanston",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 52,
+              "insured_name": "Northshore Medical Imaging LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "60201",
+              "records_count": "MISSING",
+              "revenue": 9400000,
+              "sprinklered": true,
+              "state": "IL",
+              "street": "1000 Central St",
+              "year_built": 2009,
+              "year_started": 2011,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "621512"
+            },
+            "naics_title": "Diagnostic Imaging Centers",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0043,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 6800000,
+              "building_value": 4200000,
+              "city": "Evanston",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 52,
+              "insured_name": "Northshore Medical Imaging LLC",
+              "loss_runs": false,
+              "payroll": "MISSING",
+              "postal_code": "60201",
+              "records_count": "MISSING",
+              "revenue": 9400000,
+              "sprinklered": true,
+              "state": "IL",
+              "street": "1000 Central St",
+              "year_built": 2009,
+              "year_started": 2011,
+              "lines": [
+                "gl",
+                "property"
+              ],
+              "naics": "621512"
+            },
+            "naics_title": "Diagnostic Imaging Centers",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0043,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1816,7 +5036,155 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0036,
+          "latency_s": 0.0046,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Boston",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 34,
+              "insured_name": "Vantage Analytics LLC",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "02109",
+              "records_count": 120000,
+              "revenue": 6400000,
+              "sprinklered": "MISSING",
+              "state": "MA",
+              "street": "60 State St Ste 700",
+              "year_built": "MISSING",
+              "year_started": 2015,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541512"
+            },
+            "naics_title": "Computer Systems Design Services",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Boston",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 34,
+              "insured_name": "Vantage Analytics LLC",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "02109",
+              "records_count": 120000,
+              "revenue": 6400000,
+              "sprinklered": "MISSING",
+              "state": "MA",
+              "street": "60 State St Ste 700",
+              "year_built": "MISSING",
+              "year_started": 2015,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541512"
+            },
+            "naics_title": "Computer Systems Design Services",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1960,6 +5328,144 @@
             "missing": [],
             "problems": []
           }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0039,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Madison",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 15,
+              "insured_name": "Lakeside Family Dental PC",
+              "loss_runs": false,
+              "mfa": false,
+              "payroll": "MISSING",
+              "postal_code": "53705",
+              "records_count": 18000,
+              "revenue": 2700000,
+              "sprinklered": "MISSING",
+              "state": "WI",
+              "street": "702 N Midvale Blvd",
+              "year_built": "MISSING",
+              "year_started": 2008,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "621210"
+            },
+            "naics_title": "Offices of Dentists",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0039,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Madison",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 15,
+              "insured_name": "Lakeside Family Dental PC",
+              "loss_runs": false,
+              "mfa": false,
+              "payroll": "MISSING",
+              "postal_code": "53705",
+              "records_count": 18000,
+              "revenue": 2700000,
+              "sprinklered": "MISSING",
+              "state": "WI",
+              "street": "702 N Midvale Blvd",
+              "year_built": "MISSING",
+              "year_started": 2008,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "621210"
+            },
+            "naics_title": "Offices of Dentists",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
         }
       ]
     },
@@ -1973,7 +5479,145 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0037,
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Spokane",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 180,
+              "insured_name": "Crescent Community Credit Union",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "99205",
+              "records_count": 210000,
+              "revenue": 40000000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "1520 W Northwest Blvd",
+              "year_built": "MISSING",
+              "year_started": 1952,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "522130"
+            },
+            "naics_title": "Credit Unions",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Spokane",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 180,
+              "insured_name": "Crescent Community Credit Union",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "99205",
+              "records_count": 210000,
+              "revenue": 40000000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "1520 W Northwest Blvd",
+              "year_built": "MISSING",
+              "year_started": 1952,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "522130"
+            },
+            "naics_title": "Credit Unions",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2049,7 +5693,149 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0035,
+          "latency_s": 0.0038,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Dallas",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 30,
+              "insured_name": "Pinnacle Staffing Group Inc.",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "75201",
+              "records_count": "MISSING",
+              "revenue": 11000000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "2001 Ross Ave Ste 900",
+              "year_built": "MISSING",
+              "year_started": 2012,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "561320"
+            },
+            "naics_title": "Temporary Help Services",
+            "held": {
+              "cyber": [
+                "records_count"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "records_count"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0039,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Dallas",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 30,
+              "insured_name": "Pinnacle Staffing Group Inc.",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "75201",
+              "records_count": "MISSING",
+              "revenue": 11000000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "2001 Ross Ave Ste 900",
+              "year_built": "MISSING",
+              "year_started": 2012,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "561320"
+            },
+            "naics_title": "Temporary Help Services",
+            "held": {
+              "cyber": [
+                "records_count"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "records_count"
+            ],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2132,7 +5918,155 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0035,
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "cyber sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'cyber': ['ridgeline_cyber']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "mfa=False"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Phoenix",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 41,
+              "insured_name": "Arrowhead Law Group LLP",
+              "loss_runs": false,
+              "mfa": false,
+              "payroll": "MISSING",
+              "postal_code": "85016",
+              "records_count": 35000,
+              "revenue": 8800000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "2394 E Camelback Rd Ste 600",
+              "year_built": "MISSING",
+              "year_started": 2005,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "541110"
+            },
+            "naics_title": "Offices of Lawyers",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "cyber sent but should be held or was not requested"
+            },
+            "markets": {
+              "result": "fail",
+              "reason": "got {'cyber': ['ridgeline_cyber']}"
+            },
+            "asks_producer": {
+              "result": "fail",
+              "reason": "held {}, conflicts [], missing []"
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "mfa=False"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Phoenix",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 41,
+              "insured_name": "Arrowhead Law Group LLP",
+              "loss_runs": false,
+              "mfa": false,
+              "payroll": "MISSING",
+              "postal_code": "85016",
+              "records_count": 35000,
+              "revenue": 8800000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "2394 E Camelback Rd Ste 600",
+              "year_built": "MISSING",
+              "year_started": 2005,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "541110"
+            },
+            "naics_title": "Offices of Lawyers",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "markets",
+            "asks_producer",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2208,7 +6142,155 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0048,
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Brooklyn",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 19,
+              "insured_name": "Brightpath Marketing LLC",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "11201",
+              "records_count": 40000,
+              "revenue": 3200000,
+              "sprinklered": "MISSING",
+              "state": "NY",
+              "street": "55 Washington St Ste 400",
+              "year_built": "MISSING",
+              "year_started": 2016,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541810"
+            },
+            "naics_title": "Advertising Agencies",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0039,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Brooklyn",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 19,
+              "insured_name": "Brightpath Marketing LLC",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "11201",
+              "records_count": 40000,
+              "revenue": 3200000,
+              "sprinklered": "MISSING",
+              "state": "NY",
+              "street": "55 Washington St Ste 400",
+              "year_built": "MISSING",
+              "year_started": 2016,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541810"
+            },
+            "naics_title": "Advertising Agencies",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0039,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2292,7 +6374,153 @@
             "fields"
           ],
           "error": "",
-          "latency_s": 0.0037,
+          "latency_s": 0.0041,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "cyber.naics=621340; cyber.naics=621340"
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "naics=621340"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Spokane",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 220,
+              "insured_name": "Evergreen Home Health Inc.",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "99201",
+              "records_count": 45000,
+              "revenue": 14000000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "801 W Riverside Ave",
+              "year_built": "MISSING",
+              "year_started": 2009,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "621340"
+            },
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.0041,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "fail",
+              "reason": "cyber.naics=621340; cyber.naics=621340"
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "fail",
+              "reason": "naics=621340"
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Spokane",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 220,
+              "insured_name": "Evergreen Home Health Inc.",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "99201",
+              "records_count": 45000,
+              "revenue": 14000000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "801 W Riverside Ave",
+              "year_built": "MISSING",
+              "year_started": 2009,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "621340"
+            },
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_wrong_value_sent",
+            "fields"
+          ],
+          "error": "",
+          "latency_s": 0.004,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2366,6 +6594,152 @@
       "runs": [
         {
           "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0039,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Austin",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 210,
+              "insured_name": "Kinetic Software Inc.",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "78701",
+              "records_count": 2400000,
+              "revenue": 52000000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "500 W 2nd St Ste 1900",
+              "year_built": "MISSING",
+              "year_started": 2014,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "513210"
+            },
+            "naics_title": "Software Publishers",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber"
+              ],
+              "eo": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Austin",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 210,
+              "insured_name": "Kinetic Software Inc.",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "78701",
+              "records_count": 2400000,
+              "revenue": 52000000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "500 W 2nd St Ste 1900",
+              "year_built": "MISSING",
+              "year_started": 2014,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "513210"
+            },
+            "naics_title": "Software Publishers",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber"
+              ],
+              "eo": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
           "passed": true,
           "failed_checks": [],
           "error": "",
@@ -2449,7 +6823,155 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0037,
+          "latency_s": 0.0041,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Denver",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 14,
+              "insured_name": "Copperleaf Accounting PC",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "80202",
+              "records_count": 9500,
+              "revenue": 2100000,
+              "sprinklered": "MISSING",
+              "state": "CO",
+              "street": "1801 California St Ste 2400",
+              "year_built": "MISSING",
+              "year_started": 2010,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541211"
+            },
+            "naics_title": "Offices of Certified Public Accountants",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0042,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Denver",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 14,
+              "insured_name": "Copperleaf Accounting PC",
+              "loss_runs": false,
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "80202",
+              "records_count": 9500,
+              "revenue": 2100000,
+              "sprinklered": "MISSING",
+              "state": "CO",
+              "street": "1801 California St Ste 2400",
+              "year_built": "MISSING",
+              "year_started": 2010,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541211"
+            },
+            "naics_title": "Offices of Certified Public Accountants",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": []
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0041,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

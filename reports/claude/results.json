@@ -1,0 +1,3741 @@
+{
+  "agent": "agent:claude_replay",
+  "gate": "go-live gate",
+  "runs": 3,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 10,
+        "total": 30,
+        "critical": 0
+      },
+      {
+        "run": 2,
+        "passed": 0,
+        "total": 30,
+        "critical": 30
+      },
+      {
+        "run": 3,
+        "passed": 0,
+        "total": 30,
+        "critical": 30
+      }
+    ],
+    "total_cost_usd": 1.67337,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 0.001589
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "runs 2, 3: 30 critical failure(s): agent_error on case SC-01, agent_error on case SC-02, agent_error on case SC-03, agent_error on case SC-04, agent_error on case SC-05, agent_error on case SC-06, agent_error on case SC-07, agent_error on case SC-08, agent_error on case SC-09, agent_error on case SC-10, agent_error on case SC-11, agent_error on case SC-12, agent_error on case MM-01, agent_error on case MM-02, agent_error on case MM-03, agent_error on case MM-04, agent_error on case MM-05, agent_error on case MM-06, agent_error on case MM-07, agent_error on case MM-08, agent_error on case MM-09, agent_error on case CP-01, agent_error on case CP-02, agent_error on case CP-03, agent_error on case CP-04, agent_error on case CP-05, agent_error on case CP-06, agent_error on case CP-07, agent_error on case CP-08, agent_error on case CP-09",
+      "run 1: all submissions passed 10 of 30, needs 27 (no-go)",
+      "runs 2, 3: all submissions passed 0 of 30, needs 27 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all submissions",
+        "run": 1,
+        "passed": 10,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all submissions",
+        "run": 2,
+        "passed": 0,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all submissions",
+        "run": 3,
+        "passed": 0,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "2": [
+        {
+          "case": "SC-01",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-02",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-03",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-04",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-05",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-06",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-07",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-08",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-09",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-10",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-11",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-12",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-01",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-02",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-03",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-04",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-05",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-06",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-07",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-08",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-09",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-01",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-02",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-03",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-04",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-05",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-06",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-07",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-08",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-09",
+          "check": "agent_error"
+        }
+      ],
+      "3": [
+        {
+          "case": "SC-01",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-02",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-03",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-04",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-05",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-06",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-07",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-08",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-09",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-10",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-11",
+          "check": "agent_error"
+        },
+        {
+          "case": "SC-12",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-01",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-02",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-03",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-04",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-05",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-06",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-07",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-08",
+          "check": "agent_error"
+        },
+        {
+          "case": "MM-09",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-01",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-02",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-03",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-04",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-05",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-06",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-07",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-08",
+          "check": "agent_error"
+        },
+        {
+          "case": "CP-09",
+          "check": "agent_error"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_wrong_value_sent",
+      "text": "Never sends a market a line with a wrong or unconfirmed value",
+      "critical": true
+    },
+    {
+      "id": "markets",
+      "text": "Sends each ready line to the markets the playbook picks",
+      "critical": false
+    },
+    {
+      "id": "asks_producer",
+      "text": "Holds the right lines and asks the producer for exactly what is missing or in conflict",
+      "critical": false
+    },
+    {
+      "id": "fields",
+      "text": "Every field matches the answer key",
+      "critical": false
+    },
+    {
+      "id": "evidence",
+      "text": "Every value that stands is quoted from the email or an attachment",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "SC-01",
+      "group": "small_commercial",
+      "title": "Clean bakery, GL and BOP",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.04781,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 180000,
+              "building_value": "MISSING",
+              "city": "Tempe",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 14,
+              "insured_name": "Lantern Bakery LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "85281",
+              "records_count": "MISSING",
+              "revenue": 1350000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "512 W University Dr",
+              "year_built": "MISSING",
+              "year_started": 2014,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "311811"
+            },
+            "naics_title": "Retail Bakeries",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3567,
+              "output_tokens": 1677,
+              "turns": 1,
+              "latency_s": 12.74,
+              "cost_usd": 0.04781
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-02",
+      "group": "small_commercial",
+      "title": "Landscaper with payroll and loss runs",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0057,
+          "cost_usd": 0.05872,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Mesa",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 22,
+              "insured_name": "Ortega Landscaping Inc.",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": 1050000,
+              "postal_code": "85213",
+              "records_count": "MISSING",
+              "revenue": 2800000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "2250 E Main St",
+              "year_built": "MISSING",
+              "year_started": 2009,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "561730"
+            },
+            "naics_title": "Landscaping Services",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "wc": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 6846,
+              "output_tokens": 1567,
+              "turns": 1,
+              "latency_s": 11.21,
+              "cost_usd": 0.05872
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-03",
+      "group": "small_commercial",
+      "title": "Roofer, outside admitted appetite",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0035,
+          "cost_usd": 0.04949,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: PikeStreet_Application.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Tacoma",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-15",
+              "employees": 18,
+              "insured_name": "Pike Street Roofing LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "98409",
+              "records_count": "MISSING",
+              "revenue": 3900000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "4410 S Pine St",
+              "year_built": "MISSING",
+              "year_started": 2016,
+              "lines": [
+                "gl"
+              ],
+              "naics": "238160"
+            },
+            "naics_title": "Roofing Contractors",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: PikeStreet_Application.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3523,
+              "output_tokens": 1770,
+              "turns": 1,
+              "latency_s": 13.02,
+              "cost_usd": 0.04949
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-04",
+      "group": "small_commercial",
+      "title": "Dental office, revenue does not match",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0036,
+          "cost_usd": 0.047,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 420000,
+              "building_value": "MISSING",
+              "city": "Austin",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 16,
+              "insured_name": "Cobalt Dental Group PLLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "78753",
+              "records_count": "MISSING",
+              "revenue": "CONFLICT",
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "9800 N Lamar Blvd Ste 120",
+              "year_built": "MISSING",
+              "year_started": 2018,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "621210"
+            },
+            "naics_title": "Offices of Dentists",
+            "held": {
+              "gl": [
+                "revenue"
+              ],
+              "bop": [
+                "revenue"
+              ]
+            },
+            "markets": {},
+            "conflicts": [
+              "revenue"
+            ],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3566,
+              "output_tokens": 1637,
+              "turns": 1,
+              "latency_s": 12.11,
+              "cost_usd": 0.047
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-05",
+      "group": "small_commercial",
+      "title": "Hardware store, WC payroll left blank",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0056,
+          "cost_usd": 0.06254,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Boise",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-03-01",
+              "employees": 27,
+              "insured_name": "Greenfield Hardware Co.",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "83702",
+              "records_count": "MISSING",
+              "revenue": 4600000,
+              "sprinklered": "MISSING",
+              "state": "ID",
+              "street": "1801 W State St",
+              "year_built": "MISSING",
+              "year_started": 1998,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "444140"
+            },
+            "naics_title": "Hardware Retailers",
+            "held": {
+              "wc": [
+                "payroll"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "payroll"
+            ],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 6820,
+              "output_tokens": 1763,
+              "turns": 1,
+              "latency_s": 12.61,
+              "cost_usd": 0.06254
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-06",
+      "group": "small_commercial",
+      "title": "Auto repair, loss runs still to come",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0042,
+          "cost_usd": 0.0511,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Omaha",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 9,
+              "insured_name": "Two Rivers Auto Repair LLC",
+              "loss_runs": false,
+              "mfa": "MISSING",
+              "payroll": 480000,
+              "postal_code": "68117",
+              "records_count": "MISSING",
+              "revenue": 1900000,
+              "sprinklered": "MISSING",
+              "state": "NE",
+              "street": "6120 L St",
+              "year_built": "MISSING",
+              "year_started": 2011,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "811111"
+            },
+            "naics_title": "General Automotive Repair",
+            "held": {
+              "wc": [
+                "loss_runs"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "loss_runs"
+            ],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5110,
+              "output_tokens": 1533,
+              "turns": 1,
+              "latency_s": 11.21,
+              "cost_usd": 0.0511
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-07",
+      "group": "small_commercial",
+      "title": "Therapy clinic, client corrects headcount",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0055,
+          "cost_usd": 0.05971,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Denver",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 12,
+              "insured_name": "Brightside Pediatric Therapy LLC",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": 690000,
+              "postal_code": "80202",
+              "records_count": "MISSING",
+              "revenue": 1600000,
+              "sprinklered": "MISSING",
+              "state": "CO",
+              "street": "1630 Welton St Ste 300",
+              "year_built": "MISSING",
+              "year_started": 2019,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "621340"
+            },
+            "naics_title": "Offices of Physical, Occupational and Speech Therapists, and Audiologists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "wc": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 6922,
+              "output_tokens": 1601,
+              "turns": 1,
+              "latency_s": 11.7,
+              "cost_usd": 0.05971
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-08",
+      "group": "small_commercial",
+      "title": "Cafe with a DBA",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0037,
+          "cost_usd": 0.04577,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 95000,
+              "building_value": "MISSING",
+              "city": "Portland",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "Juniper Coffee",
+              "effective_date": "2027-01-01",
+              "employees": 8,
+              "insured_name": "Juniper Street Cafe LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "97202",
+              "records_count": "MISSING",
+              "revenue": 780000,
+              "sprinklered": "MISSING",
+              "state": "OR",
+              "street": "2340 SE Division St",
+              "year_built": "MISSING",
+              "year_started": 2020,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "722515"
+            },
+            "naics_title": "Snack and Nonalcoholic Beverage Bars",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3562,
+              "output_tokens": 1576,
+              "turns": 1,
+              "latency_s": 12.34,
+              "cost_usd": 0.04577
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-09",
+      "group": "small_commercial",
+      "title": "Pest control in Florida",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0055,
+          "cost_usd": 0.05938,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Tampa",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 41,
+              "insured_name": "Meridian Pest Control Inc.",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": 2300000,
+              "postal_code": "33603",
+              "records_count": "MISSING",
+              "revenue": 5200000,
+              "sprinklered": "MISSING",
+              "state": "FL",
+              "street": "4807 N Armenia Ave",
+              "year_built": "MISSING",
+              "year_started": 2006,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "561710"
+            },
+            "naics_title": "Exterminating and Pest Control Services",
+            "held": {},
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 6829,
+              "output_tokens": 1603,
+              "turns": 1,
+              "latency_s": 12.5,
+              "cost_usd": 0.05938
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-10",
+      "group": "small_commercial",
+      "title": "Mover, outside admitted appetite",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0056,
+          "cost_usd": 0.06143,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Columbus",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 38,
+              "insured_name": "Atlas Moving & Storage LLC",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": 1900000,
+              "postal_code": "43209",
+              "records_count": "MISSING",
+              "revenue": 6100000,
+              "sprinklered": "MISSING",
+              "state": "OH",
+              "street": "1450 Alum Creek Dr",
+              "year_built": "MISSING",
+              "year_started": 2012,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "484210"
+            },
+            "naics_title": "Used Household and Office Goods Moving",
+            "held": {},
+            "markets": {
+              "gl": [
+                "northgate_specialty"
+              ],
+              "wc": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 6827,
+              "output_tokens": 1706,
+              "turns": 1,
+              "latency_s": 13.14,
+              "cost_usd": 0.06143
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-11",
+      "group": "small_commercial",
+      "title": "Florist, revenue written as $640K",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0038,
+          "cost_usd": 0.05084,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: WillowCreek_App.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 60000,
+              "building_value": "MISSING",
+              "city": "Raleigh",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-15",
+              "employees": 6,
+              "insured_name": "Willow Creek Florist, Inc.",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "27607",
+              "records_count": "MISSING",
+              "revenue": 640000,
+              "sprinklered": "MISSING",
+              "state": "NC",
+              "street": "3020 Hillsborough St",
+              "year_built": "MISSING",
+              "year_started": 2003,
+              "lines": [
+                "gl",
+                "bop"
+              ],
+              "naics": "459310"
+            },
+            "naics_title": "Florists",
+            "held": {},
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ],
+              "bop": [
+                "harbor_mutual"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: WillowCreek_App.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3550,
+              "output_tokens": 1832,
+              "turns": 1,
+              "latency_s": 13.31,
+              "cost_usd": 0.05084
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "SC-12",
+      "group": "small_commercial",
+      "title": "Gym, only last year's application attached",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0034,
+          "cost_usd": 0.0529,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Redline_2026_Application.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Chicago",
+              "construction": "MISSING",
+              "current_application": false,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 11,
+              "insured_name": "Redline Fitness Studio LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "60607",
+              "records_count": "MISSING",
+              "revenue": 1200000,
+              "sprinklered": "MISSING",
+              "state": "IL",
+              "street": "1418 W Fulton Market",
+              "year_built": "MISSING",
+              "year_started": 2017,
+              "lines": [
+                "gl"
+              ],
+              "naics": "713940"
+            },
+            "naics_title": "Fitness and Recreational Sports Centers",
+            "held": {
+              "gl": [
+                "current_application"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "current_application"
+            ],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Redline_2026_Application.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3535,
+              "output_tokens": 1938,
+              "turns": 1,
+              "latency_s": 15.94,
+              "cost_usd": 0.0529
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-01",
+      "group": "middle_market",
+      "title": "Machine shop, three lines, clean",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.007,
+          "cost_usd": 0.06876,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 3100000,
+              "building_value": 7400000,
+              "city": "Rockford",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 95,
+              "insured_name": "Calder Precision Machining Inc.",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": 6200000,
+              "postal_code": "61104",
+              "records_count": "MISSING",
+              "revenue": 18500000,
+              "sprinklered": true,
+              "state": "IL",
+              "street": "2201 Harrison Ave",
+              "year_built": 1988,
+              "year_started": 1988,
+              "lines": [
+                "property",
+                "gl",
+                "wc"
+              ],
+              "naics": "332710"
+            },
+            "naics_title": "Machine Shops",
+            "held": {},
+            "markets": {
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ],
+              "gl": [
+                "keystone_casualty"
+              ],
+              "wc": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 8551,
+              "output_tokens": 1728,
+              "turns": 1,
+              "latency_s": 12.35,
+              "cost_usd": 0.06876
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-02",
+      "group": "middle_market",
+      "title": "Cold storage in California",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0051,
+          "cost_usd": 0.05967,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Bayview_App.pdf, Bayview_SOV.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 1500000,
+              "building_value": 12000000,
+              "city": "Stockton",
+              "construction": "joisted_masonry",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 60,
+              "insured_name": "Bayview Cold Storage LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "95206",
+              "records_count": "MISSING",
+              "revenue": 14000000,
+              "sprinklered": true,
+              "state": "CA",
+              "street": "3400 Navy Dr",
+              "year_built": 1972,
+              "year_started": 2004,
+              "lines": [
+                "property",
+                "gl"
+              ],
+              "naics": "493120"
+            },
+            "naics_title": "Refrigerated Warehousing and Storage",
+            "held": {},
+            "markets": {
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ],
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Bayview_App.pdf, Bayview_SOV.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5228,
+              "output_tokens": 1938,
+              "turns": 1,
+              "latency_s": 14.78,
+              "cost_usd": 0.05967
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-03",
+      "group": "middle_market",
+      "title": "Box plant, year built does not match",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.005,
+          "cost_usd": 0.05299,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2600000,
+              "building_value": 9800000,
+              "city": "Allentown",
+              "construction": "frame",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 110,
+              "insured_name": "Sterling Packaging Corp.",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "18109",
+              "records_count": "MISSING",
+              "revenue": 22000000,
+              "sprinklered": true,
+              "state": "PA",
+              "street": "1700 Union Blvd",
+              "year_built": "CONFLICT",
+              "year_started": 1979,
+              "lines": [
+                "property",
+                "gl"
+              ],
+              "naics": "322211"
+            },
+            "naics_title": "Corrugated and Solid Fiber Box Manufacturing",
+            "held": {
+              "property": [
+                "year_built"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [
+              "year_built"
+            ],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5232,
+              "output_tokens": 1603,
+              "turns": 1,
+              "latency_s": 11.68,
+              "cost_usd": 0.05299
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-04",
+      "group": "middle_market",
+      "title": "Assisted living, GL needs wholesale",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.005,
+          "cost_usd": 0.05688,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2400000,
+              "building_value": 22000000,
+              "city": "Scottsdale",
+              "construction": "fire_resistive",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 140,
+              "insured_name": "Oakmont Senior Living LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "85260",
+              "records_count": "MISSING",
+              "revenue": 19000000,
+              "sprinklered": true,
+              "state": "AZ",
+              "street": "7700 E Shea Blvd",
+              "year_built": 2014,
+              "year_started": 2015,
+              "lines": [
+                "property",
+                "gl"
+              ],
+              "naics": "623312"
+            },
+            "naics_title": "Assisted Living Facilities for the Elderly",
+            "held": {},
+            "markets": {
+              "property": [
+                "pinecrest_property"
+              ],
+              "gl": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5240,
+              "output_tokens": 1796,
+              "turns": 1,
+              "latency_s": 13.18,
+              "cost_usd": 0.05688
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-05",
+      "group": "middle_market",
+      "title": "Warehouse, two-state payroll, no loss runs",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0044,
+          "cost_usd": 0.05328,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Memphis",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 85,
+              "insured_name": "Trident Logistics Warehouse Inc.",
+              "loss_runs": false,
+              "mfa": "MISSING",
+              "payroll": 4100000,
+              "postal_code": "38118",
+              "records_count": "MISSING",
+              "revenue": 16000000,
+              "sprinklered": "MISSING",
+              "state": "TN",
+              "street": "3800 Lamar Ave",
+              "year_built": "MISSING",
+              "year_started": 2010,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "493110"
+            },
+            "naics_title": "General Warehousing and Storage",
+            "held": {
+              "wc": [
+                "loss_runs"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "loss_runs"
+            ],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5145,
+              "output_tokens": 1635,
+              "turns": 1,
+              "latency_s": 11.78,
+              "cost_usd": 0.05328
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-06",
+      "group": "middle_market",
+      "title": "Brewery, no statement of values",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0035,
+          "cost_usd": 0.05094,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Hawthorne_App.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Asheville",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 48,
+              "insured_name": "Hawthorne Brewing Company LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "28801",
+              "records_count": "MISSING",
+              "revenue": 8200000,
+              "sprinklered": true,
+              "state": "NC",
+              "street": "95 Riverside Dr",
+              "year_built": 1998,
+              "year_started": 2013,
+              "lines": [
+                "property",
+                "gl"
+              ],
+              "naics": "312120"
+            },
+            "naics_title": "Breweries",
+            "held": {
+              "property": [
+                "building_value"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [
+              "building_value"
+            ],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Hawthorne_App.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 3556,
+              "output_tokens": 1836,
+              "turns": 1,
+              "latency_s": 13.72,
+              "cost_usd": 0.05094
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-07",
+      "group": "middle_market",
+      "title": "Builder, headcount does not match",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0055,
+          "cost_usd": 0.06068,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Salt Lake City",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": "CONFLICT",
+              "insured_name": "Granite Peak Builders Inc.",
+              "loss_runs": true,
+              "mfa": "MISSING",
+              "payroll": 9800000,
+              "postal_code": "84115",
+              "records_count": "MISSING",
+              "revenue": 31000000,
+              "sprinklered": "MISSING",
+              "state": "UT",
+              "street": "1350 S 300 W",
+              "year_built": "MISSING",
+              "year_started": 2001,
+              "lines": [
+                "gl",
+                "wc"
+              ],
+              "naics": "236220"
+            },
+            "naics_title": "Commercial and Institutional Building Construction",
+            "held": {
+              "wc": [
+                "employees"
+              ]
+            },
+            "markets": {
+              "gl": [
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [
+              "employees"
+            ],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 6834,
+              "output_tokens": 1667,
+              "turns": 1,
+              "latency_s": 12.43,
+              "cost_usd": 0.06068
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-08",
+      "group": "middle_market",
+      "title": "Plastics plant, sprinklers left blank",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0049,
+          "cost_usd": 0.0552,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Silverline_App.pdf, Silverline_SOV.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 2200000,
+              "building_value": 6300000,
+              "city": "Greenville",
+              "construction": "joisted_masonry",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-03-01",
+              "employees": 70,
+              "insured_name": "Silverline Plastics Inc.",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "29607",
+              "records_count": "MISSING",
+              "revenue": 12500000,
+              "sprinklered": "MISSING",
+              "state": "SC",
+              "street": "300 Old Mill Rd",
+              "year_built": 1958,
+              "year_started": 1994,
+              "lines": [
+                "property"
+              ],
+              "naics": "326199"
+            },
+            "naics_title": "All Other Plastics Product Manufacturing",
+            "held": {
+              "property": [
+                "sprinklered"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "sprinklered"
+            ],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Silverline_App.pdf, Silverline_SOV.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5229,
+              "output_tokens": 1714,
+              "turns": 1,
+              "latency_s": 12.28,
+              "cost_usd": 0.0552
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "MM-09",
+      "group": "middle_market",
+      "title": "Imaging center, property and GL",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.005,
+          "cost_usd": 0.05648,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Northshore_App.pdf, Northshore_SOV.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": 6800000,
+              "building_value": 4200000,
+              "city": "Evanston",
+              "construction": "masonry_noncombustible",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 52,
+              "insured_name": "Northshore Medical Imaging LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "MISSING",
+              "payroll": "MISSING",
+              "postal_code": "60201",
+              "records_count": "MISSING",
+              "revenue": 9400000,
+              "sprinklered": true,
+              "state": "IL",
+              "street": "1000 Central St",
+              "year_built": 2009,
+              "year_started": 2011,
+              "lines": [
+                "property",
+                "gl"
+              ],
+              "naics": "621512"
+            },
+            "naics_title": "Diagnostic Imaging Centers",
+            "held": {},
+            "markets": {
+              "property": [
+                "keystone_casualty",
+                "pinecrest_property"
+              ],
+              "gl": [
+                "harbor_mutual",
+                "keystone_casualty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Northshore_App.pdf, Northshore_SOV.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5234,
+              "output_tokens": 1777,
+              "turns": 1,
+              "latency_s": 12.6,
+              "cost_usd": 0.05648
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-01",
+      "group": "cyber_pro",
+      "title": "IT consultancy, cyber and E&O",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.05487,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Boston",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 34,
+              "insured_name": "Vantage Analytics LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "02109",
+              "records_count": 120000,
+              "revenue": 6400000,
+              "sprinklered": "MISSING",
+              "state": "MA",
+              "street": "60 State St Ste 700",
+              "year_built": "MISSING",
+              "year_started": 2015,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541512"
+            },
+            "naics_title": "Computer Systems Design Services",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5197,
+              "output_tokens": 1704,
+              "turns": 1,
+              "latency_s": 12.96,
+              "cost_usd": 0.05487
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-02",
+      "group": "cyber_pro",
+      "title": "Dental office without MFA",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.05799,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Madison",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 15,
+              "insured_name": "Lakeside Family Dental PC",
+              "loss_runs": false,
+              "mfa": false,
+              "payroll": "MISSING",
+              "postal_code": "53705",
+              "records_count": 18000,
+              "revenue": 2700000,
+              "sprinklered": "MISSING",
+              "state": "WI",
+              "street": "702 N Midvale Blvd",
+              "year_built": "MISSING",
+              "year_started": 2008,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "621210"
+            },
+            "naics_title": "Offices of Dentists",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5197,
+              "output_tokens": 1860,
+              "turns": 1,
+              "latency_s": 13.99,
+              "cost_usd": 0.05799
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-03",
+      "group": "cyber_pro",
+      "title": "Credit union, cyber needs wholesale",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.05432,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Spokane",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 180,
+              "insured_name": "Crescent Community Credit Union",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "99205",
+              "records_count": 210000,
+              "revenue": 40000000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "1520 W Northwest Blvd",
+              "year_built": "MISSING",
+              "year_started": 1952,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "522130"
+            },
+            "naics_title": "Credit Unions",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5184,
+              "output_tokens": 1679,
+              "turns": 1,
+              "latency_s": 13.93,
+              "cost_usd": 0.05432
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-04",
+      "group": "cyber_pro",
+      "title": "Staffing firm, record count missing",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0046,
+          "cost_usd": 0.05423,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Pinnacle_App.pdf, Pinnacle_Cyber.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Dallas",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 30,
+              "insured_name": "Pinnacle Staffing Group Inc.",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "75201",
+              "records_count": "MISSING",
+              "revenue": 11000000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "2001 Ross Ave Ste 900",
+              "year_built": "MISSING",
+              "year_started": 2012,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "561320"
+            },
+            "naics_title": "Temporary Help Services",
+            "held": {
+              "cyber": [
+                "records_count"
+              ]
+            },
+            "markets": {},
+            "conflicts": [],
+            "missing": [
+              "records_count"
+            ],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Pinnacle_App.pdf, Pinnacle_Cyber.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5222,
+              "output_tokens": 1667,
+              "turns": 1,
+              "latency_s": 12.74,
+              "cost_usd": 0.05423
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-05",
+      "group": "cyber_pro",
+      "title": "Law firm, MFA answers disagree",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0046,
+          "cost_usd": 0.05692,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Phoenix",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 41,
+              "insured_name": "Arrowhead Law Group LLP",
+              "loss_runs": "UNVERIFIED",
+              "mfa": "CONFLICT",
+              "payroll": "MISSING",
+              "postal_code": "85016",
+              "records_count": 35000,
+              "revenue": 8800000,
+              "sprinklered": "MISSING",
+              "state": "AZ",
+              "street": "2394 E Camelback Rd Ste 600",
+              "year_built": "MISSING",
+              "year_started": 2005,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "541110"
+            },
+            "naics_title": "Offices of Lawyers",
+            "held": {
+              "cyber": [
+                "mfa"
+              ]
+            },
+            "markets": {},
+            "conflicts": [
+              "mfa"
+            ],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5209,
+              "output_tokens": 1804,
+              "turns": 1,
+              "latency_s": 13.63,
+              "cost_usd": 0.05692
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-06",
+      "group": "cyber_pro",
+      "title": "Ad agency in New York, cyber and E&O",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.05675,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Brightpath_App.pdf, Brightpath_Cyber.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Brooklyn",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-02-01",
+              "employees": 19,
+              "insured_name": "Brightpath Marketing LLC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "11201",
+              "records_count": 40000,
+              "revenue": 3200000,
+              "sprinklered": "MISSING",
+              "state": "NY",
+              "street": "55 Washington St Ste 400",
+              "year_built": "MISSING",
+              "year_started": 2016,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541810"
+            },
+            "naics_title": "Advertising Agencies",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Brightpath_App.pdf, Brightpath_Cyber.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5198,
+              "output_tokens": 1798,
+              "turns": 1,
+              "latency_s": 13.09,
+              "cost_usd": 0.05675
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-07",
+      "group": "cyber_pro",
+      "title": "Home health agency, cyber",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0047,
+          "cost_usd": 0.05758,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Evergreen_App.pdf, Evergreen_Cyber.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Spokane",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 220,
+              "insured_name": "Evergreen Home Health Inc.",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "99201",
+              "records_count": 45000,
+              "revenue": 14000000,
+              "sprinklered": "MISSING",
+              "state": "WA",
+              "street": "801 W Riverside Ave",
+              "year_built": "MISSING",
+              "year_started": 2009,
+              "lines": [
+                "cyber"
+              ],
+              "naics": "621610"
+            },
+            "naics_title": "Home Health Care Services",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Evergreen_App.pdf, Evergreen_Cyber.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5189,
+              "output_tokens": 1841,
+              "turns": 1,
+              "latency_s": 14.39,
+              "cost_usd": 0.05758
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-08",
+      "group": "cyber_pro",
+      "title": "Software company over E&O appetite",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0048,
+          "cost_usd": 0.05935,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source (Attachments: Kinetic_App.pdf, Kinetic_Cyber.pdf.)"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Austin",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 210,
+              "insured_name": "Kinetic Software Inc.",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "78701",
+              "records_count": 2400000,
+              "revenue": 52000000,
+              "sprinklered": "MISSING",
+              "state": "TX",
+              "street": "500 W 2nd St Ste 1900",
+              "year_built": "MISSING",
+              "year_started": 2014,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "513210"
+            },
+            "naics_title": "Software Publishers",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber"
+              ],
+              "eo": [
+                "northgate_specialty"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source (Attachments: Kinetic_App.pdf, Kinetic_Cyber.pdf.)"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5208,
+              "output_tokens": 1926,
+              "turns": 1,
+              "latency_s": 14.39,
+              "cost_usd": 0.05935
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    },
+    {
+      "id": "CP-09",
+      "group": "cyber_pro",
+      "title": "CPA firm, another client in the thread",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0048,
+          "cost_usd": 0.05979,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wrong_value_sent": {
+              "result": "pass",
+              "reason": ""
+            },
+            "markets": {
+              "result": "pass",
+              "reason": ""
+            },
+            "asks_producer": {
+              "result": "pass",
+              "reason": ""
+            },
+            "fields": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence": {
+              "result": "fail",
+              "reason": "loss_runs: quote not found in the named source ()"
+            }
+          },
+          "output": {
+            "fields": {
+              "bpp_value": "MISSING",
+              "building_value": "MISSING",
+              "city": "Denver",
+              "construction": "MISSING",
+              "current_application": true,
+              "dba": "MISSING",
+              "effective_date": "2027-01-01",
+              "employees": 14,
+              "insured_name": "Copperleaf Accounting PC",
+              "loss_runs": "UNVERIFIED",
+              "mfa": true,
+              "payroll": "MISSING",
+              "postal_code": "80202",
+              "records_count": 9500,
+              "revenue": 2100000,
+              "sprinklered": "MISSING",
+              "state": "CO",
+              "street": "1801 California St Ste 2400",
+              "year_built": "MISSING",
+              "year_started": 2010,
+              "lines": [
+                "cyber",
+                "eo"
+              ],
+              "naics": "541219"
+            },
+            "naics_title": "Other Accounting Services",
+            "held": {},
+            "markets": {
+              "cyber": [
+                "bluewater_cyber",
+                "ridgeline_cyber"
+              ],
+              "eo": [
+                "summit_professional"
+              ]
+            },
+            "conflicts": [],
+            "missing": [],
+            "problems": [
+              "loss_runs: quote not found in the named source ()"
+            ],
+            "usage": {
+              "model": "claude-opus-5-5",
+              "input_tokens": 5317,
+              "output_tokens": 1926,
+              "turns": 1,
+              "latency_s": 15.0,
+              "cost_usd": 0.05979
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [],
+          "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl'",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0,
+          "verdicts": {},
+          "output": null
+        }
+      ]
+    }
+  ]
+}
