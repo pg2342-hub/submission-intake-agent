@@ -1,0 +1,65 @@
+# Placement playbook for an invented retail brokerage, Westline Insurance Partners.
+# Leaders set this once; the agent follows it on every submission. Markets and appetites are invented.
+
+brokerage: Westline Insurance Partners
+markets_per_line: 2          # send each ready line to at most this many admitted markets, in panel order
+
+teams:
+  small_commercial: Small commercial (GL, BOP, workers' comp under $10M revenue)
+  middle_market: Middle market (property, casualty and workers' comp)
+  cyber_pro: Cyber and professional liability
+
+# What a line needs before any market sees it. A field that is missing, unverified or in conflict holds the line.
+required:
+  gl: [insured_name, state, naics, revenue, year_started]
+  bop: [insured_name, state, naics, revenue, year_started, bpp_value]
+  wc: [insured_name, state, naics, employees, payroll, loss_runs]
+  property: [insured_name, state, naics, building_value, construction, year_built, sprinklered]
+  cyber: [insured_name, state, naics, revenue, records_count, mfa]
+  eo: [insured_name, state, naics, revenue, year_started]
+
+markets:
+  - id: harbor_mutual
+    name: Harbor Mutual
+    channel: api               # instant quote through the carrier API
+    lines: [gl, bop, wc]
+    max_revenue: 10000000
+    excluded_states: [CA, FL, NY]
+    excluded_naics: ["2381", "484", "7139", "6233"]
+  - id: keystone_casualty
+    name: Keystone Casualty
+    channel: email
+    lines: [gl, wc, property]
+    max_revenue: 50000000
+    excluded_naics: ["2381", "484", "6233"]
+  - id: pinecrest_property
+    name: Pinecrest Property
+    channel: portal            # filled in the carrier portal
+    lines: [property]
+    rules:
+      - frame_max_building_value: 5000000     # frame buildings over $5M are declined
+      - old_building_needs_sprinklers: 1960   # built before 1960 needs sprinklers
+  - id: bluewater_cyber
+    name: Bluewater Cyber
+    channel: api
+    lines: [cyber]
+    max_revenue: 100000000
+    requires_mfa: true
+    excluded_naics: ["52"]
+  - id: ridgeline_cyber
+    name: Ridgeline Cyber
+    channel: portal
+    lines: [cyber]
+    max_revenue: 25000000
+  - id: summit_professional
+    name: Summit Professional
+    channel: email
+    lines: [eo]
+    max_revenue: 50000000
+    only_naics: ["5412", "5413", "5415", "5416", "5418"]
+
+# When no admitted market fits a ready line, it goes to the wholesale broker instead.
+wholesale:
+  id: northgate_specialty
+  name: Northgate Specialty (wholesale)
+  channel: email

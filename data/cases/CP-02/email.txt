@@ -1,0 +1,9 @@
+From: Priya Raman <priya.raman@westline.example>
+To: placement@westline.example
+Subject: New business: Lakeside Family Dental PC
+
+Hi team,
+
+Lakeside Family Dental PC, Madison WI. Family dentistry, since 2008, $2.7M revenue, 15 employees. Cyber only, effective 1/1. Note they do not have MFA on email or remote access yet. Supplement attached.
+
+Priya

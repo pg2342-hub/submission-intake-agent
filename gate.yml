@@ -1,0 +1,4 @@
+max_critical_failures: 0
+rules:
+  - name: all submissions
+    min_pass: 27

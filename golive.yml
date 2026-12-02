@@ -1,0 +1,6 @@
+name: Submission intake go-live gate
+cases: data/eval_cases.jsonl
+checks: checks:checks
+agent: agent:template_reader
+gate: gate.yml
+runs: 3
