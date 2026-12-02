@@ -60,6 +60,8 @@ def check_field(name: str, prop: dict, sub: Submission) -> tuple[object, str]:
     status, value, ev = prop.get("status"), prop.get("value"), prop.get("evidence") or []
     if status == "missing":
         return MISSING, ""
+    if name == "loss_runs" and value is False:
+        return False, ""  # an absence: nothing to quote, and it holds the line until they arrive
     found = [e for e in ev if sub.contains(e.get("source", ""), e.get("quote", ""))]
     if len(found) < len(ev) or not found:
         bad = [e.get("quote", "") for e in ev if e not in found]
