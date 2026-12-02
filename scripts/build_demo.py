@@ -164,7 +164,7 @@ def trace(rec, aid, title, fields_shown):
         if not p:
             continue
         val = out["fields"].get(f)
-        shown = "In conflict, held" if val == "CONFLICT" else (f"{val:,}" if isinstance(val, int) and f != "year_started" else str(val))
+        shown = "In conflict, held" if val == "CONFLICT" else ("Yes" if val is True else "No" if val is False else f"{val:,}" if isinstance(val, int) and f != "year_started" else str(val))
         quotes = "".join(f'<div class="q"><span class="src">{e(x["source"])}</span> {e(x["quote"])}</div>' for x in p["evidence"])
         rows.append(f'<tr><td>{e(f.replace("_", " "))}</td><td class="n">{e(shown)}</td><td>{quotes}</td></tr>')
     drafts = market_drafts(out)
@@ -208,7 +208,7 @@ def herald_section(results):
             f'from Herald\'s published OpenAPI spec. On the first run that is {bodies} bodies, and <b>{ok} of {bodies}</b> validate against the spec\'s ApplicationWrite.v1 schema. '
             f'{", ".join(LINE_NAMES[x].capitalize() if i == 0 else LINE_NAMES[x] for i, x in enumerate(sorted(off)))} have no published product, so they keep going by email or portal.</p>'
             '<p class="note">One detail a deployment has to get right: Herald classifies a business with an index entry tied to a 2017 NAICS code, while the agent classifies in 2022 NAICS. '
-            f'The Census concordance changes the code for {changed} of 30 submissions. The hardware store below is 444140 in 2022 and 444130 in 2017, so the lookup asks for 444130.</p>'
+            f'The Census concordance changes the code for {changed} of 30 submissions. The hardware store below is 444140 in 2022, which the concordance maps to three 2017 codes, 444130 among them, so the lookup asks for all three and the index entry is chosen from what comes back.</p>'
             f'<div class="hx"><div><h3>Classification lookup</h3><pre>{e(look["request"])}</pre><p class="ch">2022 code {e(look["naics_2022"])}, 2017 code {e(", ".join(look["naics_2017"]))}. '
             f'The chosen index entry fills <code>{e(look["fills"])}</code>. This call and the submit call need Herald sandbox keys, so nothing is sent from this repo.</p></div>'
             f'<div><h3>SC-05, general liability</h3><pre class="json">{e(body)}</pre><p class="ch">Workers\' comp is held because the payroll box was blank, so it has no body yet.</p></div></div>')
