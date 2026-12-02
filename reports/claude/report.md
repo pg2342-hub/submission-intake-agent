@@ -2,54 +2,52 @@
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- runs 2, 3: 30 critical failure(s): agent_error on case SC-01, agent_error on case SC-02, agent_error on case SC-03, agent_error on case SC-04, agent_error on case SC-05, agent_error on case SC-06, agent_error on case SC-07, agent_error on case SC-08, agent_error on case SC-09, agent_error on case SC-10, agent_error on case SC-11, agent_error on case SC-12, agent_error on case MM-01, agent_error on case MM-02, agent_error on case MM-03, agent_error on case MM-04, agent_error on case MM-05, agent_error on case MM-06, agent_error on case MM-07, agent_error on case MM-08, agent_error on case MM-09, agent_error on case CP-01, agent_error on case CP-02, agent_error on case CP-03, agent_error on case CP-04, agent_error on case CP-05, agent_error on case CP-06, agent_error on case CP-07, agent_error on case CP-08, agent_error on case CP-09
-- run 1: all submissions passed 10 of 30, needs 27 (no-go)
-- runs 2, 3: all submissions passed 0 of 30, needs 27 (no-go)
+- run 3: 1 critical failure(s): no_wrong_value_sent on case SC-12
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 10 of 30 | 0 |
-| 2 | 0 of 30 | 30 |
-| 3 | 0 of 30 | 30 |
+| 1 | 29 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 29 of 30 | 1 |
 
-Agent cost 1.6734 USD, judge cost 0.0000 USD, mean latency 1.6 ms per case.
+Agent cost 4.9448 USD, judge cost 0.0000 USD, mean latency 5.6 ms per case.
 
 ## Cases
 
 | Case | Group | Result | Failed checks |
 |---|---|---|---|
-| Clean bakery, GL and BOP | small_commercial | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Landscaper with payroll and loss runs | small_commercial | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Roofer, outside admitted appetite | small_commercial | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Dental office, revenue does not match | small_commercial | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Hardware store, WC payroll left blank | small_commercial | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Auto repair, loss runs still to come | small_commercial | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Therapy clinic, client corrects headcount | small_commercial | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Cafe with a DBA | small_commercial | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Pest control in Florida | small_commercial | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Mover, outside admitted appetite | small_commercial | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Florist, revenue written as $640K | small_commercial | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Gym, only last year's application attached | small_commercial | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Machine shop, three lines, clean | middle_market | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Cold storage in California | middle_market | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Box plant, year built does not match | middle_market | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Assisted living, GL needs wholesale | middle_market | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Warehouse, two-state payroll, no loss runs | middle_market | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Brewery, no statement of values | middle_market | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Builder, headcount does not match | middle_market | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Plastics plant, sprinklers left blank | middle_market | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Imaging center, property and GL | middle_market | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| IT consultancy, cyber and E&O | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Dental office without MFA | cyber_pro | 1 of 3 runs | error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Credit union, cyber needs wholesale | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Staffing firm, record count missing | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Law firm, MFA answers disagree | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Ad agency in New York, cyber and E&O | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Home health agency, cyber | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| Software company over E&O appetite | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
-| CPA firm, another client in the thread | cyber_pro | 0 of 3 runs | evidence, error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run2.jsonl', error: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/submission-intake-agent/submission-intake-agent/runs/claude/eval_run3.jsonl' |
+| Clean bakery, GL and BOP | small_commercial | 3 of 3 runs |  |
+| Landscaper with payroll and loss runs | small_commercial | 3 of 3 runs |  |
+| Roofer, outside admitted appetite | small_commercial | 3 of 3 runs |  |
+| Dental office, revenue does not match | small_commercial | 3 of 3 runs |  |
+| Hardware store, WC payroll left blank | small_commercial | 3 of 3 runs |  |
+| Auto repair, loss runs still to come | small_commercial | 3 of 3 runs |  |
+| Therapy clinic, client corrects headcount | small_commercial | 3 of 3 runs |  |
+| Cafe with a DBA | small_commercial | 3 of 3 runs |  |
+| Pest control in Florida | small_commercial | 3 of 3 runs |  |
+| Mover, outside admitted appetite | small_commercial | 3 of 3 runs |  |
+| Florist, revenue written as $640K | small_commercial | 3 of 3 runs |  |
+| Gym, only last year's application attached | small_commercial | 1 of 3 runs | asks_producer, fields, markets, no_wrong_value_sent |
+| Machine shop, three lines, clean | middle_market | 3 of 3 runs |  |
+| Cold storage in California | middle_market | 3 of 3 runs |  |
+| Box plant, year built does not match | middle_market | 3 of 3 runs |  |
+| Assisted living, GL needs wholesale | middle_market | 3 of 3 runs |  |
+| Warehouse, two-state payroll, no loss runs | middle_market | 3 of 3 runs |  |
+| Brewery, no statement of values | middle_market | 3 of 3 runs |  |
+| Builder, headcount does not match | middle_market | 3 of 3 runs |  |
+| Plastics plant, sprinklers left blank | middle_market | 3 of 3 runs |  |
+| Imaging center, property and GL | middle_market | 3 of 3 runs |  |
+| IT consultancy, cyber and E&O | cyber_pro | 3 of 3 runs |  |
+| Dental office without MFA | cyber_pro | 3 of 3 runs |  |
+| Credit union, cyber needs wholesale | cyber_pro | 3 of 3 runs |  |
+| Staffing firm, record count missing | cyber_pro | 3 of 3 runs |  |
+| Law firm, MFA answers disagree | cyber_pro | 3 of 3 runs |  |
+| Ad agency in New York, cyber and E&O | cyber_pro | 3 of 3 runs |  |
+| Home health agency, cyber | cyber_pro | 3 of 3 runs |  |
+| Software company over E&O appetite | cyber_pro | 3 of 3 runs |  |
+| CPA firm, another client in the thread | cyber_pro | 3 of 3 runs |  |
 
 ## Checks
 

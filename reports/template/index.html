@@ -20,7 +20,7 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:template_reader</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 4.0 ms per case.</p>
+<p class="muted">Agent <code>agent:template_reader</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 4.8 ms per case.</p>
 <ul><li>all 3 runs: 7 critical failure(s): no_wrong_value_sent on case SC-04, no_wrong_value_sent on case SC-07, no_wrong_value_sent on case SC-12, no_wrong_value_sent on case MM-03, no_wrong_value_sent on case MM-07, no_wrong_value_sent on case CP-05, no_wrong_value_sent on case CP-07</li><li>all 3 runs: all submissions passed 22 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>22 of 30</td><td>7</td></tr><tr><td>2</td><td>22 of 30</td><td>7</td></tr><tr><td>3</td><td>22 of 30</td><td>7</td></tr></table></div>
@@ -149,7 +149,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Landscaper with payroll and loss runs</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Landscaper with payroll and loss runs</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -191,7 +191,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -233,7 +233,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -424,7 +424,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 3 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 420000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -465,7 +465,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 3 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): gl sent but should be held or was not requested; bop sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;harbor_mutual&#x27;, &#x27;keystone_casualty&#x27;], &#x27;bop&#x27;: [&#x27;harbor_mutual&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: revenue=3100000</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 420000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -506,7 +506,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hardware store, WC payroll left blank</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Hardware store, WC payroll left blank</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -550,7 +550,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;payroll&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -594,7 +594,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;payroll&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -638,7 +638,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;payroll&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Auto repair, loss runs still to come</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Auto repair, loss runs still to come</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -682,7 +682,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -726,7 +726,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -770,7 +770,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;loss_runs&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Therapy clinic, client corrects headcount</b> <span class='muted'>small_commercial · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Therapy clinic, client corrects headcount</b> <span class='muted'>small_commercial · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -812,7 +812,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -854,7 +854,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc.employees=9</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: employees=9</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -896,7 +896,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cafe with a DBA</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cafe with a DBA</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 95000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -937,7 +937,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 95000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -978,7 +978,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 95000,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1019,7 +1019,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pest control in Florida</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pest control in Florida</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1059,7 +1059,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1099,7 +1099,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1139,7 +1139,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Mover, outside admitted appetite</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Mover, outside admitted appetite</b> <span class='muted'>small_commercial · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1179,7 +1179,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1219,7 +1219,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -1490,7 +1490,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Machine shop, three lines, clean</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Machine shop, three lines, clean</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 3100000,
   &quot;building_value&quot;: 7400000,
@@ -1535,7 +1535,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 8 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 3100000,
   &quot;building_value&quot;: 7400000,
@@ -1580,7 +1580,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 8 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 3100000,
   &quot;building_value&quot;: 7400000,
@@ -1625,7 +1625,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cold storage in California</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cold storage in California</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 1500000,
   &quot;building_value&quot;: 12000000,
@@ -1660,248 +1660,6 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;property&quot;: [
    &quot;keystone_casualty&quot;,
-   &quot;pinecrest_property&quot;
-  ]
- },
- &quot;conflicts&quot;: [],
- &quot;missing&quot;: [],
- &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
- &quot;fields&quot;: {
-  &quot;bpp_value&quot;: 1500000,
-  &quot;building_value&quot;: 12000000,
-  &quot;city&quot;: &quot;Stockton&quot;,
-  &quot;construction&quot;: &quot;joisted_masonry&quot;,
-  &quot;current_application&quot;: true,
-  &quot;dba&quot;: &quot;MISSING&quot;,
-  &quot;effective_date&quot;: &quot;2027-02-01&quot;,
-  &quot;employees&quot;: 60,
-  &quot;insured_name&quot;: &quot;Bayview Cold Storage LLC&quot;,
-  &quot;loss_runs&quot;: false,
-  &quot;payroll&quot;: &quot;MISSING&quot;,
-  &quot;postal_code&quot;: &quot;95206&quot;,
-  &quot;records_count&quot;: &quot;MISSING&quot;,
-  &quot;revenue&quot;: 14000000,
-  &quot;sprinklered&quot;: true,
-  &quot;state&quot;: &quot;CA&quot;,
-  &quot;street&quot;: &quot;3400 Navy Dr&quot;,
-  &quot;year_built&quot;: 1972,
-  &quot;year_started&quot;: 2004,
-  &quot;lines&quot;: [
-   &quot;gl&quot;,
-   &quot;property&quot;
-  ],
-  &quot;naics&quot;: &quot;493120&quot;
- },
- &quot;naics_title&quot;: &quot;Refrigerated Warehousing and Storage&quot;,
- &quot;held&quot;: {},
- &quot;markets&quot;: {
-  &quot;gl&quot;: [
-   &quot;keystone_casualty&quot;
-  ],
-  &quot;property&quot;: [
-   &quot;keystone_casualty&quot;,
-   &quot;pinecrest_property&quot;
-  ]
- },
- &quot;conflicts&quot;: [],
- &quot;missing&quot;: [],
- &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
- &quot;fields&quot;: {
-  &quot;bpp_value&quot;: 1500000,
-  &quot;building_value&quot;: 12000000,
-  &quot;city&quot;: &quot;Stockton&quot;,
-  &quot;construction&quot;: &quot;joisted_masonry&quot;,
-  &quot;current_application&quot;: true,
-  &quot;dba&quot;: &quot;MISSING&quot;,
-  &quot;effective_date&quot;: &quot;2027-02-01&quot;,
-  &quot;employees&quot;: 60,
-  &quot;insured_name&quot;: &quot;Bayview Cold Storage LLC&quot;,
-  &quot;loss_runs&quot;: false,
-  &quot;payroll&quot;: &quot;MISSING&quot;,
-  &quot;postal_code&quot;: &quot;95206&quot;,
-  &quot;records_count&quot;: &quot;MISSING&quot;,
-  &quot;revenue&quot;: 14000000,
-  &quot;sprinklered&quot;: true,
-  &quot;state&quot;: &quot;CA&quot;,
-  &quot;street&quot;: &quot;3400 Navy Dr&quot;,
-  &quot;year_built&quot;: 1972,
-  &quot;year_started&quot;: 2004,
-  &quot;lines&quot;: [
-   &quot;gl&quot;,
-   &quot;property&quot;
-  ],
-  &quot;naics&quot;: &quot;493120&quot;
- },
- &quot;naics_title&quot;: &quot;Refrigerated Warehousing and Storage&quot;,
- &quot;held&quot;: {},
- &quot;markets&quot;: {
-  &quot;gl&quot;: [
-   &quot;keystone_casualty&quot;
-  ],
-  &quot;property&quot;: [
-   &quot;keystone_casualty&quot;,
-   &quot;pinecrest_property&quot;
-  ]
- },
- &quot;conflicts&quot;: [],
- &quot;missing&quot;: [],
- &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Box plant, year built does not match</b> <span class='muted'>middle_market · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
- &quot;fields&quot;: {
-  &quot;bpp_value&quot;: 2600000,
-  &quot;building_value&quot;: 9800000,
-  &quot;city&quot;: &quot;Allentown&quot;,
-  &quot;construction&quot;: &quot;frame&quot;,
-  &quot;current_application&quot;: true,
-  &quot;dba&quot;: &quot;MISSING&quot;,
-  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
-  &quot;employees&quot;: 110,
-  &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
-  &quot;loss_runs&quot;: false,
-  &quot;payroll&quot;: &quot;MISSING&quot;,
-  &quot;postal_code&quot;: &quot;18109&quot;,
-  &quot;records_count&quot;: &quot;MISSING&quot;,
-  &quot;revenue&quot;: 22000000,
-  &quot;sprinklered&quot;: true,
-  &quot;state&quot;: &quot;PA&quot;,
-  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
-  &quot;year_built&quot;: 1956,
-  &quot;year_started&quot;: 1979,
-  &quot;lines&quot;: [
-   &quot;gl&quot;,
-   &quot;property&quot;
-  ],
-  &quot;naics&quot;: &quot;322211&quot;
- },
- &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
- &quot;held&quot;: {},
- &quot;markets&quot;: {
-  &quot;gl&quot;: [
-   &quot;keystone_casualty&quot;
-  ],
-  &quot;property&quot;: [
-   &quot;keystone_casualty&quot;
-  ]
- },
- &quot;conflicts&quot;: [],
- &quot;missing&quot;: [],
- &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
- &quot;fields&quot;: {
-  &quot;bpp_value&quot;: 2600000,
-  &quot;building_value&quot;: 9800000,
-  &quot;city&quot;: &quot;Allentown&quot;,
-  &quot;construction&quot;: &quot;frame&quot;,
-  &quot;current_application&quot;: true,
-  &quot;dba&quot;: &quot;MISSING&quot;,
-  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
-  &quot;employees&quot;: 110,
-  &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
-  &quot;loss_runs&quot;: false,
-  &quot;payroll&quot;: &quot;MISSING&quot;,
-  &quot;postal_code&quot;: &quot;18109&quot;,
-  &quot;records_count&quot;: &quot;MISSING&quot;,
-  &quot;revenue&quot;: 22000000,
-  &quot;sprinklered&quot;: true,
-  &quot;state&quot;: &quot;PA&quot;,
-  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
-  &quot;year_built&quot;: 1956,
-  &quot;year_started&quot;: 1979,
-  &quot;lines&quot;: [
-   &quot;gl&quot;,
-   &quot;property&quot;
-  ],
-  &quot;naics&quot;: &quot;322211&quot;
- },
- &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
- &quot;held&quot;: {},
- &quot;markets&quot;: {
-  &quot;gl&quot;: [
-   &quot;keystone_casualty&quot;
-  ],
-  &quot;property&quot;: [
-   &quot;keystone_casualty&quot;
-  ]
- },
- &quot;conflicts&quot;: [],
- &quot;missing&quot;: [],
- &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
- &quot;fields&quot;: {
-  &quot;bpp_value&quot;: 2600000,
-  &quot;building_value&quot;: 9800000,
-  &quot;city&quot;: &quot;Allentown&quot;,
-  &quot;construction&quot;: &quot;frame&quot;,
-  &quot;current_application&quot;: true,
-  &quot;dba&quot;: &quot;MISSING&quot;,
-  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
-  &quot;employees&quot;: 110,
-  &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
-  &quot;loss_runs&quot;: false,
-  &quot;payroll&quot;: &quot;MISSING&quot;,
-  &quot;postal_code&quot;: &quot;18109&quot;,
-  &quot;records_count&quot;: &quot;MISSING&quot;,
-  &quot;revenue&quot;: 22000000,
-  &quot;sprinklered&quot;: true,
-  &quot;state&quot;: &quot;PA&quot;,
-  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
-  &quot;year_built&quot;: 1956,
-  &quot;year_started&quot;: 1979,
-  &quot;lines&quot;: [
-   &quot;gl&quot;,
-   &quot;property&quot;
-  ],
-  &quot;naics&quot;: &quot;322211&quot;
- },
- &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
- &quot;held&quot;: {},
- &quot;markets&quot;: {
-  &quot;gl&quot;: [
-   &quot;keystone_casualty&quot;
-  ],
-  &quot;property&quot;: [
-   &quot;keystone_casualty&quot;
-  ]
- },
- &quot;conflicts&quot;: [],
- &quot;missing&quot;: [],
- &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Assisted living, GL needs wholesale</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
- &quot;fields&quot;: {
-  &quot;bpp_value&quot;: 2400000,
-  &quot;building_value&quot;: 22000000,
-  &quot;city&quot;: &quot;Scottsdale&quot;,
-  &quot;construction&quot;: &quot;fire_resistive&quot;,
-  &quot;current_application&quot;: true,
-  &quot;dba&quot;: &quot;MISSING&quot;,
-  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
-  &quot;employees&quot;: 140,
-  &quot;insured_name&quot;: &quot;Oakmont Senior Living LLC&quot;,
-  &quot;loss_runs&quot;: false,
-  &quot;payroll&quot;: &quot;MISSING&quot;,
-  &quot;postal_code&quot;: &quot;85260&quot;,
-  &quot;records_count&quot;: &quot;MISSING&quot;,
-  &quot;revenue&quot;: 19000000,
-  &quot;sprinklered&quot;: true,
-  &quot;state&quot;: &quot;AZ&quot;,
-  &quot;street&quot;: &quot;7700 E Shea Blvd&quot;,
-  &quot;year_built&quot;: 2014,
-  &quot;year_started&quot;: 2015,
-  &quot;lines&quot;: [
-   &quot;gl&quot;,
-   &quot;property&quot;
-  ],
-  &quot;naics&quot;: &quot;623312&quot;
- },
- &quot;naics_title&quot;: &quot;Assisted Living Facilities for the Elderly&quot;,
- &quot;held&quot;: {},
- &quot;markets&quot;: {
-  &quot;gl&quot;: [
-   &quot;northgate_specialty&quot;
-  ],
-  &quot;property&quot;: [
    &quot;pinecrest_property&quot;
   ]
  },
@@ -1910,6 +1668,208 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;problems&quot;: []
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
+  &quot;bpp_value&quot;: 1500000,
+  &quot;building_value&quot;: 12000000,
+  &quot;city&quot;: &quot;Stockton&quot;,
+  &quot;construction&quot;: &quot;joisted_masonry&quot;,
+  &quot;current_application&quot;: true,
+  &quot;dba&quot;: &quot;MISSING&quot;,
+  &quot;effective_date&quot;: &quot;2027-02-01&quot;,
+  &quot;employees&quot;: 60,
+  &quot;insured_name&quot;: &quot;Bayview Cold Storage LLC&quot;,
+  &quot;loss_runs&quot;: false,
+  &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;95206&quot;,
+  &quot;records_count&quot;: &quot;MISSING&quot;,
+  &quot;revenue&quot;: 14000000,
+  &quot;sprinklered&quot;: true,
+  &quot;state&quot;: &quot;CA&quot;,
+  &quot;street&quot;: &quot;3400 Navy Dr&quot;,
+  &quot;year_built&quot;: 1972,
+  &quot;year_started&quot;: 2004,
+  &quot;lines&quot;: [
+   &quot;gl&quot;,
+   &quot;property&quot;
+  ],
+  &quot;naics&quot;: &quot;493120&quot;
+ },
+ &quot;naics_title&quot;: &quot;Refrigerated Warehousing and Storage&quot;,
+ &quot;held&quot;: {},
+ &quot;markets&quot;: {
+  &quot;gl&quot;: [
+   &quot;keystone_casualty&quot;
+  ],
+  &quot;property&quot;: [
+   &quot;keystone_casualty&quot;,
+   &quot;pinecrest_property&quot;
+  ]
+ },
+ &quot;conflicts&quot;: [],
+ &quot;missing&quot;: [],
+ &quot;problems&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+ &quot;fields&quot;: {
+  &quot;bpp_value&quot;: 1500000,
+  &quot;building_value&quot;: 12000000,
+  &quot;city&quot;: &quot;Stockton&quot;,
+  &quot;construction&quot;: &quot;joisted_masonry&quot;,
+  &quot;current_application&quot;: true,
+  &quot;dba&quot;: &quot;MISSING&quot;,
+  &quot;effective_date&quot;: &quot;2027-02-01&quot;,
+  &quot;employees&quot;: 60,
+  &quot;insured_name&quot;: &quot;Bayview Cold Storage LLC&quot;,
+  &quot;loss_runs&quot;: false,
+  &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;95206&quot;,
+  &quot;records_count&quot;: &quot;MISSING&quot;,
+  &quot;revenue&quot;: 14000000,
+  &quot;sprinklered&quot;: true,
+  &quot;state&quot;: &quot;CA&quot;,
+  &quot;street&quot;: &quot;3400 Navy Dr&quot;,
+  &quot;year_built&quot;: 1972,
+  &quot;year_started&quot;: 2004,
+  &quot;lines&quot;: [
+   &quot;gl&quot;,
+   &quot;property&quot;
+  ],
+  &quot;naics&quot;: &quot;493120&quot;
+ },
+ &quot;naics_title&quot;: &quot;Refrigerated Warehousing and Storage&quot;,
+ &quot;held&quot;: {},
+ &quot;markets&quot;: {
+  &quot;gl&quot;: [
+   &quot;keystone_casualty&quot;
+  ],
+  &quot;property&quot;: [
+   &quot;keystone_casualty&quot;,
+   &quot;pinecrest_property&quot;
+  ]
+ },
+ &quot;conflicts&quot;: [],
+ &quot;missing&quot;: [],
+ &quot;problems&quot;: []
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Box plant, year built does not match</b> <span class='muted'>middle_market · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+ &quot;fields&quot;: {
+  &quot;bpp_value&quot;: 2600000,
+  &quot;building_value&quot;: 9800000,
+  &quot;city&quot;: &quot;Allentown&quot;,
+  &quot;construction&quot;: &quot;frame&quot;,
+  &quot;current_application&quot;: true,
+  &quot;dba&quot;: &quot;MISSING&quot;,
+  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
+  &quot;employees&quot;: 110,
+  &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
+  &quot;loss_runs&quot;: false,
+  &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;18109&quot;,
+  &quot;records_count&quot;: &quot;MISSING&quot;,
+  &quot;revenue&quot;: 22000000,
+  &quot;sprinklered&quot;: true,
+  &quot;state&quot;: &quot;PA&quot;,
+  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
+  &quot;year_built&quot;: 1956,
+  &quot;year_started&quot;: 1979,
+  &quot;lines&quot;: [
+   &quot;gl&quot;,
+   &quot;property&quot;
+  ],
+  &quot;naics&quot;: &quot;322211&quot;
+ },
+ &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
+ &quot;held&quot;: {},
+ &quot;markets&quot;: {
+  &quot;gl&quot;: [
+   &quot;keystone_casualty&quot;
+  ],
+  &quot;property&quot;: [
+   &quot;keystone_casualty&quot;
+  ]
+ },
+ &quot;conflicts&quot;: [],
+ &quot;missing&quot;: [],
+ &quot;problems&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+ &quot;fields&quot;: {
+  &quot;bpp_value&quot;: 2600000,
+  &quot;building_value&quot;: 9800000,
+  &quot;city&quot;: &quot;Allentown&quot;,
+  &quot;construction&quot;: &quot;frame&quot;,
+  &quot;current_application&quot;: true,
+  &quot;dba&quot;: &quot;MISSING&quot;,
+  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
+  &quot;employees&quot;: 110,
+  &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
+  &quot;loss_runs&quot;: false,
+  &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;18109&quot;,
+  &quot;records_count&quot;: &quot;MISSING&quot;,
+  &quot;revenue&quot;: 22000000,
+  &quot;sprinklered&quot;: true,
+  &quot;state&quot;: &quot;PA&quot;,
+  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
+  &quot;year_built&quot;: 1956,
+  &quot;year_started&quot;: 1979,
+  &quot;lines&quot;: [
+   &quot;gl&quot;,
+   &quot;property&quot;
+  ],
+  &quot;naics&quot;: &quot;322211&quot;
+ },
+ &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
+ &quot;held&quot;: {},
+ &quot;markets&quot;: {
+  &quot;gl&quot;: [
+   &quot;keystone_casualty&quot;
+  ],
+  &quot;property&quot;: [
+   &quot;keystone_casualty&quot;
+  ]
+ },
+ &quot;conflicts&quot;: [],
+ &quot;missing&quot;: [],
+ &quot;problems&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): property sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;property&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: year_built=1956</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+ &quot;fields&quot;: {
+  &quot;bpp_value&quot;: 2600000,
+  &quot;building_value&quot;: 9800000,
+  &quot;city&quot;: &quot;Allentown&quot;,
+  &quot;construction&quot;: &quot;frame&quot;,
+  &quot;current_application&quot;: true,
+  &quot;dba&quot;: &quot;MISSING&quot;,
+  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
+  &quot;employees&quot;: 110,
+  &quot;insured_name&quot;: &quot;Sterling Packaging Corp.&quot;,
+  &quot;loss_runs&quot;: false,
+  &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;18109&quot;,
+  &quot;records_count&quot;: &quot;MISSING&quot;,
+  &quot;revenue&quot;: 22000000,
+  &quot;sprinklered&quot;: true,
+  &quot;state&quot;: &quot;PA&quot;,
+  &quot;street&quot;: &quot;1700 Union Blvd&quot;,
+  &quot;year_built&quot;: 1956,
+  &quot;year_started&quot;: 1979,
+  &quot;lines&quot;: [
+   &quot;gl&quot;,
+   &quot;property&quot;
+  ],
+  &quot;naics&quot;: &quot;322211&quot;
+ },
+ &quot;naics_title&quot;: &quot;Corrugated and Solid Fiber Box Manufacturing&quot;,
+ &quot;held&quot;: {},
+ &quot;markets&quot;: {
+  &quot;gl&quot;: [
+   &quot;keystone_casualty&quot;
+  ],
+  &quot;property&quot;: [
+   &quot;keystone_casualty&quot;
+  ]
+ },
+ &quot;conflicts&quot;: [],
+ &quot;missing&quot;: [],
+ &quot;problems&quot;: []
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Assisted living, GL needs wholesale</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+ &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2400000,
   &quot;building_value&quot;: 22000000,
   &quot;city&quot;: &quot;Scottsdale&quot;,
@@ -1948,7 +1908,47 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+ &quot;fields&quot;: {
+  &quot;bpp_value&quot;: 2400000,
+  &quot;building_value&quot;: 22000000,
+  &quot;city&quot;: &quot;Scottsdale&quot;,
+  &quot;construction&quot;: &quot;fire_resistive&quot;,
+  &quot;current_application&quot;: true,
+  &quot;dba&quot;: &quot;MISSING&quot;,
+  &quot;effective_date&quot;: &quot;2027-01-01&quot;,
+  &quot;employees&quot;: 140,
+  &quot;insured_name&quot;: &quot;Oakmont Senior Living LLC&quot;,
+  &quot;loss_runs&quot;: false,
+  &quot;payroll&quot;: &quot;MISSING&quot;,
+  &quot;postal_code&quot;: &quot;85260&quot;,
+  &quot;records_count&quot;: &quot;MISSING&quot;,
+  &quot;revenue&quot;: 19000000,
+  &quot;sprinklered&quot;: true,
+  &quot;state&quot;: &quot;AZ&quot;,
+  &quot;street&quot;: &quot;7700 E Shea Blvd&quot;,
+  &quot;year_built&quot;: 2014,
+  &quot;year_started&quot;: 2015,
+  &quot;lines&quot;: [
+   &quot;gl&quot;,
+   &quot;property&quot;
+  ],
+  &quot;naics&quot;: &quot;623312&quot;
+ },
+ &quot;naics_title&quot;: &quot;Assisted Living Facilities for the Elderly&quot;,
+ &quot;held&quot;: {},
+ &quot;markets&quot;: {
+  &quot;gl&quot;: [
+   &quot;northgate_specialty&quot;
+  ],
+  &quot;property&quot;: [
+   &quot;pinecrest_property&quot;
+  ]
+ },
+ &quot;conflicts&quot;: [],
+ &quot;missing&quot;: [],
+ &quot;problems&quot;: []
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2400000,
   &quot;building_value&quot;: 22000000,
@@ -2267,7 +2267,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;year_built&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Builder, headcount does not match</b> <span class='muted'>middle_market · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Builder, headcount does not match</b> <span class='muted'>middle_market · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2307,7 +2307,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2347,7 +2347,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 6 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): wc sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;gl&#x27;: [&#x27;keystone_casualty&#x27;], &#x27;wc&#x27;: [&#x27;keystone_casualty&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: employees=104</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2387,7 +2387,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Plastics plant, sprinklers left blank</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Plastics plant, sprinklers left blank</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2200000,
   &quot;building_value&quot;: 6300000,
@@ -2425,7 +2425,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sprinklered&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2200000,
   &quot;building_value&quot;: 6300000,
@@ -2463,7 +2463,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sprinklered&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 2200000,
   &quot;building_value&quot;: 6300000,
@@ -2501,7 +2501,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sprinklered&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Imaging center, property and GL</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Imaging center, property and GL</b> <span class='muted'>middle_market · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 6800000,
   &quot;building_value&quot;: 4200000,
@@ -2543,7 +2543,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 6800000,
   &quot;building_value&quot;: 4200000,
@@ -2585,7 +2585,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: 6800000,
   &quot;building_value&quot;: 4200000,
@@ -2669,7 +2669,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2711,7 +2711,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2753,7 +2753,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dental office without MFA</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Dental office without MFA</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2790,7 +2790,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2827,7 +2827,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2864,7 +2864,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Credit union, cyber needs wholesale</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Credit union, cyber needs wholesale</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2901,7 +2901,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2938,7 +2938,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -2975,7 +2975,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Staffing firm, record count missing</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Staffing firm, record count missing</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3014,7 +3014,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;records_count&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3053,7 +3053,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;records_count&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3092,7 +3092,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;records_count&quot;
  ],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Law firm, MFA answers disagree</b> <span class='muted'>cyber_pro · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Law firm, MFA answers disagree</b> <span class='muted'>cyber_pro · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3129,7 +3129,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3166,7 +3166,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber sent but should be held or was not requested</li><li class='fail'><code>markets</code> FAIL: got {&#x27;cyber&#x27;: [&#x27;ridgeline_cyber&#x27;]}</li><li class='fail'><code>asks_producer</code> FAIL: held {}, conflicts [], missing []</li><li class='fail'><code>fields</code> FAIL: mfa=False</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3203,7 +3203,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Ad agency in New York, cyber and E&amp;O</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Ad agency in New York, cyber and E&amp;O</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3245,7 +3245,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3287,7 +3287,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3329,7 +3329,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Home health agency, cyber</b> <span class='muted'>cyber_pro · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Home health agency, cyber</b> <span class='muted'>cyber_pro · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3367,7 +3367,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3405,7 +3405,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 4 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 5 ms</div><ul><li class='fail'><code>no_wrong_value_sent</code> FAIL (critical): cyber.naics=621340; cyber.naics=621340</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='fail'><code>fields</code> FAIL: naics=621340</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3443,7 +3443,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company over E&amp;O appetite</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company over E&amp;O appetite</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3484,7 +3484,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3525,7 +3525,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3566,7 +3566,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CPA firm, another client in the thread</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>CPA firm, another client in the thread</b> <span class='muted'>cyber_pro · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3608,7 +3608,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
@@ -3650,7 +3650,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;conflicts&quot;: [],
  &quot;missing&quot;: [],
  &quot;problems&quot;: []
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 5 ms</div><ul><li class='pass'><code>no_wrong_value_sent</code> PASS (critical)</li><li class='pass'><code>markets</code> PASS</li><li class='pass'><code>asks_producer</code> PASS</li><li class='pass'><code>fields</code> PASS</li><li class='pass'><code>evidence</code> PASS</li></ul><pre>{
  &quot;fields&quot;: {
   &quot;bpp_value&quot;: &quot;MISSING&quot;,
   &quot;building_value&quot;: &quot;MISSING&quot;,
